@@ -21,7 +21,7 @@ Los desarrolladores senior aportan experiencia avanzada en diseño de software, 
 
 Los desarrolladores junior suelen tener menos experiencia, pero su contribución sigue siendo esencial para el trabajo de equipo y el desarrollo de software.
 
-## Tabla del Equipo de Desarrollo
+## Tabla precios del Equipo de Desarrollo
 | ROL | Persona | COSTE/HORA |
 | ------------ | ------------ | ------------ |
 | Product Owner | @d2nt4 | 80€ |
