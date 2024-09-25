@@ -9,6 +9,7 @@ Dada nuestra poca experiencia con Proceso Unificado, y como consecuencia de la p
 - El proceso de desarrollo a seguir será una variación de SCRUM adaptada a este proyecto y a los miembros de nuestro equipo.
 - Los sprints realizados tendrán una duración de 1 semana.
 - La revisión del sprint y la retrospectiva del sprint se hará en los laboratorios de GPS (miércoles a las 9:30).
+- La planificación del sprint se hará en los laboratorios de ASEE (jueves a las 11:30)
 - En lugar de hacer reuniones diarias, se opta por reuniones adaptadas a los horarios de los miembros del equipo:
     - Lunes 18:00
     - Miércoles 09:30
