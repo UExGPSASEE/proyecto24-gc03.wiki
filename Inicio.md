@@ -4,7 +4,7 @@ problemas específicos o mejoran procesos en distintos sectores. Nuestro objetiv
 
 Nos encargamos de todas las fases del desarrollo, desde el análisis de requisitos hasta la programación, el control de calidad y el soporte técnico. Trabajamos con metodologías ágiles para garantizar la eficiencia y la adaptación continua a los cambios durante el ciclo de vida del software, asegurando que nuestras soluciones sean escalables y de alta calidad.
 
-# Definición del Equipo de Trabajo
+# 👥 Definición del Equipo de Trabajo
 ## Product Owner
 
 El Product Owner es responsable de maximizar el valor del producto y gestionar el backlog del proyecto.
