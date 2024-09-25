@@ -20,3 +20,11 @@ Los desarrolladores senior aportan experiencia avanzada en diseño de software, 
 ## Dev Junior
 
 Los desarrolladores junior suelen tener menos experiencia, pero su contribución sigue siendo esencial para el trabajo de equipo y el desarrollo de software.
+
+### Tabla del Equipo de Desarrollo
+| ROL | Persona | COSTE/HORA |
+| ------------ | ------------ | ------------ |
+| Product Owner | Fila 1, Col 2| Fila 1, Col 3|
+| Scrum Master | Fila 2, Col 2| Fila 2, Col 3|
+| Dev Senior | | |
+| Dev Junior | | |
