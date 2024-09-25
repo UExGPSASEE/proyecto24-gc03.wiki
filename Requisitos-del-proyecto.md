@@ -16,6 +16,12 @@
     1. Funcionalidad de "Mi Lista" para agregar contenidos favoritos.
     2. Historial de visualización.
     3. Calificación del contenido (estrellas o pulgares arriba/abajo).
+5. Infraestructura de Video
+    1. Sistema de compresión y codificación de video (H.264, H.265, VP9, AV1).
+    2. Red de distribución de contenidos (CDN) para asegurar una transmisión rápida y estable.
+6. Integración con Redes Sociales
+    1. Opción de compartir contenido o recomendaciones a través de redes sociales.
+    2. Autenticación usando cuentas de redes sociales (Facebook, Google, etc.).
 
 # Requisitos No Funcionales
 
@@ -38,12 +44,3 @@
     1. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa).
     2. Gestión de derechos de autor y distribución de contenido por región.
     3. Políticas de privacidad claras para los usuarios.
-
-# Requisitos Técnicos
-
-1. Infraestructura de Video
-    1. Sistema de compresión y codificación de video (H.264, H.265, VP9, AV1).
-    2. Red de distribución de contenidos (CDN) para asegurar una transmisión rápida y estable.
-2. Integración con Redes Sociales
-    1. Opción de compartir contenido o recomendaciones a través de redes sociales.
-    2. Autenticación usando cuentas de redes sociales (Facebook, Google, etc.).
