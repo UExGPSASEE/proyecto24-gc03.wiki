@@ -1,1 +1,1 @@
-Welcome to the proyecto24-gc03 wiki!
+Esta es la wiki del grupo 3 de GPS.
