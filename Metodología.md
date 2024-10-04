@@ -27,4 +27,5 @@ Dada nuestra poca experiencia con Proceso Unificado, y como consecuencia de la p
             - El código está comentado en su totalidad.
             - La documentación de la wiki está actualizada.
     - Related Entries: enlazan los requisitos entre sí.
+
 #Definición de la Idea/Producto a Desarrollar
