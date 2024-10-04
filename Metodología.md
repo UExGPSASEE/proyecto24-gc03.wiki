@@ -1,4 +1,4 @@
-# :hammer_and_wrench: Identificación del Modelo de Proceso de Desarrollo
+# 🛠 Identificación del Modelo de Proceso de Desarrollo
 
 Hemos elegido SCRUM sobre Proceso Unificado debido a que SCRUM es un modelo que ofrece mayor flexibilidad a la hora de desarrollar un proyecto, permitiéndonos modificar de forma dinámica los requisitos después de cada sprint a medida que se desarrolla el proyecto y la documentación del mismo.
 
