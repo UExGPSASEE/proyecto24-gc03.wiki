@@ -1,1 +1,1 @@
-# Capacidad del Equipo
+# 👥 Capacidad del Equipo
