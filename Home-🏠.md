@@ -1,1 +1,1 @@
-Esta es la wiki del grupo 3 de GPS.
+# Capacidad del Equipo
