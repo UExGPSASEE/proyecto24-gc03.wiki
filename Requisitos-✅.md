@@ -46,3 +46,14 @@
     3. Políticas de privacidad claras para los usuarios.
 
 # Relaciones entre Requisitos
+- Usuarios: CRUD de usuario (crear, leer, modificar y borrar).
+- Tipos de Usuarios ↔ Gestión de usuarios.
+- Catálogo de contenido: CRUD y listar.
+- Gestor de contenido ↔ CRUD de catálogo (crear, leer, modificar y borrar).
+- Etiquetas ↔ Catálogo.
+- Búsqueda ↔ Catálogo.
+- Reproducción de contenido ↔ Catálogo.
+- Reanudar visualización ↔ Catálogo y Usuarios.
+- Lista de favoritos ↔ Catálogo y Usuarios.
+- Botón de me gusta ↔ Catálogo y Usuarios.
+- Infraestructura de video ↔ Catalogo.
