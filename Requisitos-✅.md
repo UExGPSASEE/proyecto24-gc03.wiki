@@ -44,3 +44,5 @@
     1. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa).
     2. Gestión de derechos de autor y distribución de contenido por región.
     3. Políticas de privacidad claras para los usuarios.
+
+# Relaciones entre Requisitos
