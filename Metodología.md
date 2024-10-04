@@ -28,4 +28,4 @@ Dada nuestra poca experiencia con Proceso Unificado, y como consecuencia de la p
             - La documentación de la wiki está actualizada.
     - Related Entries: enlazan los requisitos entre sí.
 
-#Definición de la Idea/Producto a Desarrollar
+# Definición de la Idea/Producto a Desarrollar
