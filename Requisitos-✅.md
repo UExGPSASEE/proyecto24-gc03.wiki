@@ -23,7 +23,7 @@
     1. Opción de compartir contenido o recomendaciones a través de redes sociales.
     2. Autenticación usando cuentas de redes sociales (Facebook, Google, etc.).
 
-# Requisitos No Funcionales
+# 🌐 Requisitos No Funcionales
 
 1. Rendimiento
     1. Carga rápida del catálogo y del contenido.
