@@ -45,7 +45,7 @@
     2. Gestión de derechos de autor y distribución de contenido por región.
     3. Políticas de privacidad claras para los usuarios.
 
-# Relaciones entre Requisitos
+# 🔗 Relaciones entre Requisitos
 - Usuarios: CRUD de usuario (crear, leer, modificar y borrar).
 - Tipos de Usuarios ↔ Gestión de usuarios.
 - Catálogo de contenido: CRUD y listar.
