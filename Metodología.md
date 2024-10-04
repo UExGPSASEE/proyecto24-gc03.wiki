@@ -29,3 +29,6 @@ Dada nuestra poca experiencia con Proceso Unificado, y como consecuencia de la p
     - Related Entries: enlazan los requisitos entre sí.
 
 # Definición de la Idea/Producto a Desarrollar
+StreamHub será una plataforma de *streaming* de video que permitirá a los usuarios ver películas y series a cambio de una suscripción periódica. Además, la plataforma realizará recomendaciones personalizadas para cada usuario basándose el contenido visualizado y en las opiniones de otros usuarios. 
+
+También permitirá a los usuarios incluir películas y series a su lista personalizada de títulos para verlas más adelante. Es más, la aplicación guardará el momento en el que un usuario dejó de ver una película o serie para poder retomarla más adelante.
