@@ -57,3 +57,36 @@
 - Lista de favoritos ↔ Catálogo y Usuarios.
 - Botón de me gusta ↔ Catálogo y Usuarios.
 - Infraestructura de video ↔ Catalogo.
+
+# 🕒 Estimación de los Requisitos
+| **Requisito**                                                                      | **Prioridad** | **Tipo Requisito** |
+|------------------------------------------------------------------------------------|---------------|--------------------|
+| Definición de Usuario Cliente                                                      | Alta          | Funcional           |
+| Definición de Usuario Gestor                                                       | Alta          | Funcional           |
+| Definición de Usuario Administrador                                                | Alta          | Funcional           |
+| Registro y autenticación de usuarios (correo electrónico)                          | Alta          | Funcional           |
+| Gestión de contenido por parte del gestor (CRUD)                                   | Alta          | Funcional           |
+| Funciones de pausa, avance rápido y retroceso                                      | Alta          | Funcional           |
+| Carga rápida del catálogo y del contenido                                          | Alta          | No Funcional        |
+| Baja latencia en la reproducción de videos                                         | Alta          | No Funcional        |
+| Disponibilidad 24/7.                                                               | Alta          | No Funcional        |
+| Cifrado de datos durante el almacenamiento y la transmisión (HTTPS).               | Alta          | No Funcional        |
+| Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth) | Alta          | No Funcional        |
+| Interfaz de usuario intuitiva y fácil de usar                                      | Alta          | No Funcional        |
+| Recuperación de contraseñas                                                        | Media         | Funcional           |
+| Búsqueda avanzada por título, género, etc.                                         | Media         | Funcional           |
+| Funciones de volumen (subir, bajar, silenciar)                                     | Media         | Funcional           |
+| Botón "Like"                                                                       | Media         | Funcional           |
+| Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio      | Media         | No Funcional        |
+| Listado de películas y series (y documentales con tags)                            | Baja          | Funcional           |
+| Categorías y géneros de contenido                                                  | Baja          | Funcional           |
+| Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.)          | Baja          | Funcional           |
+| Función de reproducción automática del siguiente episodio en series                | Baja          | Funcional           |
+| Subtítulos                                                                         | Baja          | Funcional           |
+| Funcionalidad "Mi Lista" (lista de favoritos)                                      | Baja          | Funcional           |
+| Reanudar videos por donde se dejó                                                  | Baja          | Funcional           |
+| Compartir contenido en redes sociales                                              | Baja          | Funcional           |
+| Autenticación usando redes sociales (Google, etc.)                                 | Baja          | No Funcional        |
+| Adaptabilidad a diferentes tamaños de pantalla y dispositivos                      | Baja          | No Funcional        |
+| Gestión de derechos de autor y distribución de contenido por región.               | Baja          | No Funcional        |
+| Políticas de privacidad claras para los usuarios                                   | Baja          | No Funcional        |
