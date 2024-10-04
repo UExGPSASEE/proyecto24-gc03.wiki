@@ -1,4 +1,4 @@
-# Requisitos Funcionales
+# 📝 Requisitos Funcionales
 
 1. Gestión de Usuarios
     1. Registro y autenticación de usuarios (correo electrónico).
