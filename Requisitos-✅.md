@@ -91,6 +91,8 @@
 | Gestión de derechos de autor y distribución de contenido por región.               | Baja          | No Funcional        |
 | Políticas de privacidad claras para los usuarios                                   | Baja          | No Funcional        |
 
+# 🏃‍♂️ Planificación de los Sprint
+
 | **Nº de sprint** | **Tiempo estimado** | **Requisitos**                                                                                                                                             |
 |------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1                | 18.5                | - Definición de Usuario Cliente <br> - Definición de Usuario Gestor <br> - Definición de Usuario Administrador <br> - Registro y autenticación de usuarios (correo electrónico) <br> - Gestión de contenido por parte del gestor (CRUD) <br> - Carga rápida del catálogo y del contenido <br> - Baja latencia en la reproducción de videos <br> - Disponibilidad 24/7 |
