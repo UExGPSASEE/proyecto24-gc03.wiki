@@ -1,113 +1,113 @@
 # 📝 Requisitos Funcionales e Historias de Usuario
 
-# Tipos de Usuarios
-- **a. Usuario Cliente**: son los clientes de la plataforma que pagan suscripciones y visualizan el contenido.
+## 1. Tipos de Usuarios
+- **1a. Usuario Cliente**: son los clientes de la plataforma que pagan suscripciones y visualizan el contenido.
     - *Como cliente, quiero poder registrarme en la plataforma para poder usarla.*
 
-- **b. Usuario Gestor de contenido**: son los trabajadores que suben contenido a la aplicación y lo mantienen actualizado.
+- **1b. Usuario Gestor de contenido**: son los trabajadores que suben contenido a la aplicación y lo mantienen actualizado.
     - *Como gestor, quiero poder subir contenido audivisual al sistema.*
 
-- **c. Usuario Administrador**: es el responsable de los gestores de contenido.
+- **1c. Usuario Administrador**: es el responsable de los gestores de contenido.
     - *Como administrador, quiero poder gestionar a los gestores de contenido de la plataforma.*
 
-# Gestión de Usuarios
-- **a. Registro y autenticación de usuarios (correo electrónico)**.
+## 2. Gestión de Usuarios
+- **2a. Registro y autenticación de usuarios (correo electrónico)**.
     - *Como usuario, quiero poder registrarme en el sistema.*
 
-- **b. Recuperación de contraseñas**.
+- **2b. Recuperación de contraseñas**.
     - *Como usuario, quiero poder recuperar mi contraseña.*
 
-# Catálogo de Contenidos
-- **a. Gestión de contenido por parte del gestor (CRUD)**.
+## 3. Catálogo de Contenidos
+- **3a. Gestión de contenido por parte del gestor (CRUD)**.
     - *Como gestor, quiero poder realizar operaciones CRUD sobre el contenido para gestionarlo correctamente.*
 
-- **b. Listado de películas y series (y documentales (con tags))**.
+- **3b. Listado de películas y series (y documentales (con tags))**.
     - *Como cliente, quiero poder elegir entre películas y series para tener más variedad.*
 
-- **c. Categorías y géneros de contenido**.
+- **3c. Categorías y géneros de contenido**.
     - *Como cliente, quiero que el contenido esté etiquetado para conocerlo mejor.*
 
-- **d. Búsqueda avanzada por título, género, etc.**
+- **3d. Búsqueda avanzada por título, género, etc.**
     - *Como cliente, quiero poder realizar búsquedas avanzadas por distintos parámetros.*
 
-- **e. Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.)**.
+- **3e. Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.)**.
     - *Como cliente, quiero poder leer descripciones detalladas del contenido para saber mejor qué contenido ver.*
 
-# Reproducción de Contenidos
-- **a. Función de reproducción automática del siguiente episodio en series (Opcional)**.
+## 4. Reproducción de Contenidos
+- **4a. Función de reproducción automática del siguiente episodio en series (Opcional)**.
     - *Como cliente, quiero que tras terminar de visualizar un episodio, avance al siguiente (si lo hay).*
 
-- **b. Funciones de pausa, avance rápido y retroceso**.
+- **4b. Funciones de pausa, avance rápido y retroceso**.
     - *Como cliente, quiero poder interactuar con el contenido visualizado.*
 
-- **c. Funciones de volumen (subir, bajar, silenciar)**.
+- **4c. Funciones de volumen (subir, bajar, silenciar)**.
     - *Como cliente, quiero poder controlar el volumen del contenido.*
 
-- **d. Subtítulos**.
+- **4d. Subtítulos**.
     - *Como cliente, quiero poder tener subtítulos en el contenido.*
 
-# Lista de favoritos y otras funcionalidades
-- **a. Funcionalidad de "Mi Lista" para agregar contenidos favoritos**.
+## 5. Lista de favoritos y otras funcionalidades
+- **5a. Funcionalidad de "Mi Lista" para agregar contenidos favoritos**.
     - *Como usuario cliente, quiero poder agregar a “Mi lista“ mis contenidos favoritos para poder almacenar en un mismo sitio todo lo que quiero ver en un futuro.*
 
-- **b. Seguimiento de las visualizaciones (poder reanudar el video por donde lo dejaste)**.
+- **5b. Seguimiento de las visualizaciones (poder reanudar el video por donde lo dejaste)**.
     - *Como usuario cliente, quiero que si dejo de ver a la mitad una película o un capítulo, la siguiente vez que lo reproduzca este siga en el minuto que lo dejé.*
 
-- **c. Botón de “me gusta”**.
+- **5c. Botón de “me gusta”**.
     - *Como usuario cliente, quiero poder saber cuántas personas de la plataforma han indicado que “les gusta” un determinado contenido, así como indicarlo yo.*
 
-# Integración con Redes Sociales (Usando APIs)
-- **a. Opción de compartir contenido o recomendaciones a través de redes sociales**.
+## 6. Integración con Redes Sociales (Usando APIs)
+- **6a. Opción de compartir contenido o recomendaciones a través de redes sociales**.
     - *Como usuario, quiero poder compartir el contenido que veo a través de redes sociales para comunicarme con la gente.*
 
-- **b. Autenticación usando cuentas de redes sociales (Google, etc.)**.
+- **6b. Autenticación usando cuentas de redes sociales (Google, etc.)**.
     - *Como usuario, quiero poder autenticarme usando mi cuenta de Google por comodidad.*
 
 # 🌐 Requisitos No Funcionales e Historias de Usuario
 
 ## 1. Rendimiento
-- **a. Carga rápida del catálogo y del contenido**.
+- **1a. Carga rápida del catálogo y del contenido**.
     - *Como usuario cliente, quiero poder ver el contenido rápidamente.*
     
-- **b. Baja latencia en la reproducción de videos**.
+- **1b. Baja latencia en la reproducción de videos**.
     - *Como usuario cliente, quiero poder ver los videos rápidamente.*
 
-- **c. Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio**.
+- **1c. Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio**.
     - *Como usuario gestor, quiero ser capaz de gestionar los picos de tráfico para que no afecten a la calidad del servicio.*
 
 ## 2. Disponibilidad
-- **a. Disponibilidad 24/7**.
+- **2a. Disponibilidad 24/7**.
     - *Como cliente, quiero que el contenido esté siempre disponible.*
 
 ## 3. Seguridad
-- **a. Cifrado de datos durante el almacenamiento y la transmisión (HTTPS)**.
+- **3a. Cifrado de datos durante el almacenamiento y la transmisión (HTTPS)**.
     - *Como usuario, quiero que mis datos se cifren para que estén seguros.*
 
-- **b. Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth)**.
+- **3b. Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth)**.
     - *Como usuario, quiero que mis datos se almacenen de forma segura.*
 
 ## 4. Experiencia de Usuario (UX)
-- **a. Interfaz de usuario intuitiva y fácil de usar**.
+- **4a. Interfaz de usuario intuitiva y fácil de usar**.
     - *Como usuario, quiero usar una interfaz intuitiva para no perderme.*
 
-- **b. Navegación fluida y bien organizada del catálogo**.
+- **4b. Navegación fluida y bien organizada del catálogo**.
     - *Como usuario, quiero poder navegar cómodamente por el contenido.*
 
-- **c. Adaptabilidad a diferentes tamaños de pantalla y dispositivos**.
+- **4c. Adaptabilidad a diferentes tamaños de pantalla y dispositivos**.
     - *Como usuario, quiero poder usar la aplicación en distintos dispositivos.*
 
 ## 5. Escalabilidad (horizontal)
-- **a. Infraestructura escalable para soportar crecimiento de usuarios, contenido y funcionalidades**.
+- **5a. Infraestructura escalable para soportar crecimiento de usuarios, contenido y funcionalidades**.
     - *Como administrador, quiero que la infraestructura sea escalable para poder aumentar su tamaño fácilmente.*
 
 ## 6. Legal y Cumplimiento
-- **a. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa)**.
+- **6a. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa)**.
     - *Como usuario, quiero que la aplicación cumpla con regulaciones de privacidad para que mis datos estén seguros.*
 
-- **b. Gestión de derechos de autor y distribución de contenido por región**.
+- **6b. Gestión de derechos de autor y distribución de contenido por región**.
     - *Como usuario, quiero tener seguridad de que no se están vulnerando derechos de autor en la plataforma para tener confianza.*
 
-- **c. Políticas de privacidad claras para los usuarios**.
+- **6c. Políticas de privacidad claras para los usuarios**.
     - *Como usuario, quiero poder tener acceso fácil a mi política de privacidad para conocer mis derechos.*
 
 # 🔗 Relaciones entre Requisitos
