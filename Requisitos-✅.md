@@ -65,25 +65,50 @@
 
 # 🌐 Requisitos No Funcionales
 
-1. Rendimiento
-    1. Carga rápida del catálogo y del contenido.
-    2. Baja latencia en la reproducción de videos.
-    3. Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio.
-2. Disponibilidad
-    1. Disponibilidad 24/7.
-3. Seguridad
-    1. Cifrado de datos durante el almacenamiento y la transmisión (HTTPS, DRM).
-    2. Gestión segura de la autenticación y los datos personales de los usuarios.
-4. Experiencia de Usuario (UX)
-    1. Interfaz de usuario intuitiva y fácil de usar.
-    2. Navegación fluida y bien organizada del catálogo.
-    3. Adaptabilidad a diferentes tamaños de pantalla y dispositivos.
-5. Escalabilidad
-    1. Infraestructura escalable para soportar crecimiento de usuarios, contenido y funcionalidades.
-6. Legal y Cumplimiento
-    1. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa).
-    2. Gestión de derechos de autor y distribución de contenido por región.
-    3. Políticas de privacidad claras para los usuarios.
+## 1. Rendimiento
+- **a. Carga rápida del catálogo y del contenido**.
+    - *Como usuario cliente, quiero poder ver el contenido rápidamente.*
+    
+- **b. Baja latencia en la reproducción de videos**.
+    - *Como usuario cliente, quiero poder ver los videos rápidamente.*
+
+- **c. Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio**.
+    - *Como usuario gestor, quiero ser capaz de gestionar los picos de tráfico para que no afecten a la calidad del servicio.*
+
+## 2. Disponibilidad
+- **a. Disponibilidad 24/7**.
+    - *Como cliente, quiero que el contenido esté siempre disponible.*
+
+## 3. Seguridad
+- **a. Cifrado de datos durante el almacenamiento y la transmisión (HTTPS)**.
+    - *Como usuario, quiero que mis datos se cifren para que estén seguros.*
+
+- **b. Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth)**.
+    - *Como usuario, quiero que mis datos se almacenen de forma segura.*
+
+## 4. Experiencia de Usuario (UX)
+- **a. Interfaz de usuario intuitiva y fácil de usar**.
+    - *Como usuario, quiero usar una interfaz intuitiva para no perderme.*
+
+- **b. Navegación fluida y bien organizada del catálogo**.
+    - *Como usuario, quiero poder navegar cómodamente por el contenido.*
+
+- **c. Adaptabilidad a diferentes tamaños de pantalla y dispositivos**.
+    - *Como usuario, quiero poder usar la aplicación en distintos dispositivos.*
+
+## 5. Escalabilidad (horizontal)
+- **a. Infraestructura escalable para soportar crecimiento de usuarios, contenido y funcionalidades**.
+    - *Como administrador, quiero que la infraestructura sea escalable para poder aumentar su tamaño fácilmente.*
+
+## 6. Legal y Cumplimiento
+- **a. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa)**.
+    - *Como usuario, quiero que la aplicación cumpla con regulaciones de privacidad para que mis datos estén seguros.*
+
+- **b. Gestión de derechos de autor y distribución de contenido por región**.
+    - *Como usuario, quiero tener seguridad de que no se están vulnerando derechos de autor en la plataforma para tener confianza.*
+
+- **c. Políticas de privacidad claras para los usuarios**.
+    - *Como usuario, quiero poder tener acceso fácil a mi política de privacidad para conocer mis derechos.*
 
 # 🔗 Relaciones entre Requisitos
 - Usuarios: CRUD de usuario (crear, leer, modificar y borrar).
