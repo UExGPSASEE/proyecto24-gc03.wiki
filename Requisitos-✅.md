@@ -60,7 +60,7 @@
 
 # 🕒 Estimación de los Requisitos
 | **Requisito**                                                                      | **Prioridad** | **Tipo Requisito** |
-|------------------------------------------------------------------------------------|---------------|--------------------|
+|------------------------------------------------------------------------------------|---------------|---------------------|
 | Definición de Usuario Cliente                                                      | Alta          | Funcional           |
 | Definición de Usuario Gestor                                                       | Alta          | Funcional           |
 | Definición de Usuario Administrador                                                | Alta          | Funcional           |
@@ -90,3 +90,35 @@
 | Adaptabilidad a diferentes tamaños de pantalla y dispositivos                      | Baja          | No Funcional        |
 | Gestión de derechos de autor y distribución de contenido por región.               | Baja          | No Funcional        |
 | Políticas de privacidad claras para los usuarios                                   | Baja          | No Funcional        |
+
+| **Nº de sprint** | **Tiempo estimado** | **Requisitos**                                                                  |                                                                                       |
+|------------------|---------------------|---------------------------------------------------------------------------------|
+| 1                | 18.5                | - Definición de Usuario Cliente                                                                                                                                         |
+|                  |                     | - Definición de Usuario Gestor                                                                                                                                          |
+|                  |                     | - Definición de Usuario Administrador                                                                                                                                   |
+|                  |                     | - Registro y autenticación de usuarios (correo electrónico)                                                                                                             |
+|                  |                     | - Gestión de contenido por parte del gestor (CRUD)                                                                                                                      |
+|                  |                     | - Carga rápida del catálogo y del contenido                                                                                                                             |
+|                  |                     | - Baja latencia en la reproducción de videos                                                                                                                            |
+|                  |                     | - Disponibilidad 24/7.                                                                                                                                                  |
+| 2                | 18                  | - Funciones de pausa, avance rápido y retroceso                                                                                                                         |
+|                  |                     | - Cifrado de datos durante el almacenamiento y la transmisión (HTTPS).                                                                                                  |
+|                  |                     | - Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth)                                                                                    |
+|                  |                     | - Interfaz de usuario intuitiva y fácil de usar                                                                                                                         |
+|                  |                     | - Recuperación de contraseñas                                                                                                                                           |
+|                  |                     | - Búsqueda avanzada por título, género, etc.                                                                                                                            |
+| 3                | 18.5                | - Funciones de volumen (subir, bajar, silenciar)                                                                                                                        |
+|                  |                     | - Botón "Like"                                                                                                                                                          |
+|                  |                     | - Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio                                                                                         |
+|                  |                     | - Funcionalidad "Mi Lista" (lista de favoritos)                                                                                                                         |
+|                  |                     | - Categorías y géneros de contenido                                                                                                                                     |
+|                  |                     | - Adaptabilidad a diferentes tamaños de pantalla y dispositivos                                                                                                         |
+| 4                | 19                  | - Listado de películas y series (y documentales con tags)                                                                                                               |
+|                  |                     | - Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.)                                                                                             |
+|                  |                     | - Función de reproducción automática del siguiente episodio en series                                                                                                   |
+|                  |                     | - Subtítulos                                                                                                                                                            |
+|                  |                     | - Reanudar videos por donde se dejó                                                                                                                                     |
+|                  |                     | - Compartir contenido en redes sociales                                                                                                                                 |
+|                  |                     | - Autenticación usando redes sociales (Google, etc.)                                                                                                                   |
+|                  |                     | - Gestión de derechos de autor y distribución de contenido por región.                                                                                                  |
+|                  |                     | - Políticas de privacidad claras para los usuarios                                                                                                                     
