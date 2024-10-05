@@ -86,7 +86,7 @@
 | Funcionalidad "Mi Lista" (lista de favoritos)                                                          | Baja          | Funcional           | 6         |
 | Reanudar videos por donde se dejó                                                                      | Baja          | Funcional           | 5         |
 | Compartir contenido en redes sociales                                                                  | Baja          | Funcional           | 2         |
-| Autenticación usando redes sociales (Google, etc.)                                                     | Baja          | No Funcional        | 3         |
+| Autenticación usando redes sociales (Google, etc.)                                                     | Baja          | No Funcional        | 2         |
 | Adaptabilidad a diferentes tamaños de pantalla y dispositivos                                          | Baja          | No Funcional        | 3         |
 | Gestión de derechos de autor y distribución de contenido por región.                                   | Baja          | No Funcional        | 0.5       |
 | Políticas de privacidad claras para los usuarios                                                       | Baja          | No Funcional        | 0.5       |
