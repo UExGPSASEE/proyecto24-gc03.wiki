@@ -1,4 +1,4 @@
-# 📝 Requisitos Funcionales
+# 📝 Requisitos Funcionales e Historias de Usuario
 
 # Tipos de Usuarios
 - **a. Usuario Cliente**: son los clientes de la plataforma que pagan suscripciones y visualizan el contenido.
@@ -63,7 +63,7 @@
 - **b. Autenticación usando cuentas de redes sociales (Google, etc.)**.
     - *Como usuario, quiero poder autenticarme usando mi cuenta de Google por comodidad.*
 
-# 🌐 Requisitos No Funcionales
+# 🌐 Requisitos No Funcionales e Historias de Usuario
 
 ## 1. Rendimiento
 - **a. Carga rápida del catálogo y del contenido**.
