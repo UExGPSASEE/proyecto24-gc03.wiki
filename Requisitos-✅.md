@@ -1,27 +1,67 @@
 # 📝 Requisitos Funcionales
 
-1. Gestión de Usuarios
-    1. Registro y autenticación de usuarios (correo electrónico).
-    2. Recuperación de contraseñas.
-2. Catálogo de Contenidos
-    1. Listado de películas, series y documentales.
-    2. Categorías y géneros de contenido.
-    3. Búsqueda avanzada por título, actor, género, etc.
-    4. Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.).
-3. Reproducción de Contenidos
-    1. Opción de seleccionar subtítulos y audio en varios idiomas.
-    2. Función de reproducción automática del siguiente episodio en series.
-    3. Funciones de pausa, avance rápido y retroceso.
-4. Listas Personalizadas y Favoritos
-    1. Funcionalidad de "Mi Lista" para agregar contenidos favoritos.
-    2. Historial de visualización.
-    3. Calificación del contenido (estrellas o pulgares arriba/abajo).
-5. Infraestructura de Video
-    1. Sistema de compresión y codificación de video (H.264, H.265, VP9, AV1).
-    2. Red de distribución de contenidos (CDN) para asegurar una transmisión rápida y estable.
-6. Integración con Redes Sociales
-    1. Opción de compartir contenido o recomendaciones a través de redes sociales.
-    2. Autenticación usando cuentas de redes sociales (Facebook, Google, etc.).
+# Tipos de Usuarios
+- **a. Usuario Cliente**: son los clientes de la plataforma que pagan suscripciones y visualizan el contenido.
+    - *Como cliente, quiero poder registrarme en la plataforma para poder usarla.*
+
+- **b. Usuario Gestor de contenido**: son los trabajadores que suben contenido a la aplicación y lo mantienen actualizado.
+    - *Como gestor, quiero poder subir contenido audivisual al sistema.*
+
+- **c. Usuario Administrador**: es el responsable de los gestores de contenido.
+    - *Como administrador, quiero poder gestionar a los gestores de contenido de la plataforma.*
+
+# Gestión de Usuarios
+- **a. Registro y autenticación de usuarios (correo electrónico)**.
+    - *Como usuario, quiero poder registrarme en el sistema.*
+
+- **b. Recuperación de contraseñas**.
+    - *Como usuario, quiero poder recuperar mi contraseña.*
+
+# Catálogo de Contenidos
+- **a. Gestión de contenido por parte del gestor (CRUD)**.
+    - *Como gestor, quiero poder realizar operaciones CRUD sobre el contenido para gestionarlo correctamente.*
+
+- **b. Listado de películas y series (y documentales (con tags))**.
+    - *Como cliente, quiero poder elegir entre películas y series para tener más variedad.*
+
+- **c. Categorías y géneros de contenido**.
+    - *Como cliente, quiero que el contenido esté etiquetado para conocerlo mejor.*
+
+- **d. Búsqueda avanzada por título, género, etc.**
+    - *Como cliente, quiero poder realizar búsquedas avanzadas por distintos parámetros.*
+
+- **e. Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.)**.
+    - *Como cliente, quiero poder leer descripciones detalladas del contenido para saber mejor qué contenido ver.*
+
+# Reproducción de Contenidos
+- **a. Función de reproducción automática del siguiente episodio en series (Opcional)**.
+    - *Como cliente, quiero que tras terminar de visualizar un episodio, avance al siguiente (si lo hay).*
+
+- **b. Funciones de pausa, avance rápido y retroceso**.
+    - *Como cliente, quiero poder interactuar con el contenido visualizado.*
+
+- **c. Funciones de volumen (subir, bajar, silenciar)**.
+    - *Como cliente, quiero poder controlar el volumen del contenido.*
+
+- **d. Subtítulos**.
+    - *Como cliente, quiero poder tener subtítulos en el contenido.*
+
+# Lista de favoritos y otras funcionalidades
+- **a. Funcionalidad de "Mi Lista" para agregar contenidos favoritos**.
+    - *Como usuario cliente, quiero poder agregar a “Mi lista“ mis contenidos favoritos para poder almacenar en un mismo sitio todo lo que quiero ver en un futuro.*
+
+- **b. Seguimiento de las visualizaciones (poder reanudar el video por donde lo dejaste)**.
+    - *Como usuario cliente, quiero que si dejo de ver a la mitad una película o un capítulo, la siguiente vez que lo reproduzca este siga en el minuto que lo dejé.*
+
+- **c. Botón de “me gusta”**.
+    - *Como usuario cliente, quiero poder saber cuántas personas de la plataforma han indicado que “les gusta” un determinado contenido, así como indicarlo yo.*
+
+# Integración con Redes Sociales (Usando APIs)
+- **a. Opción de compartir contenido o recomendaciones a través de redes sociales**.
+    - *Como usuario, quiero poder compartir el contenido que veo a través de redes sociales para comunicarme con la gente.*
+
+- **b. Autenticación usando cuentas de redes sociales (Google, etc.)**.
+    - *Como usuario, quiero poder autenticarme usando mi cuenta de Google por comodidad.*
 
 # 🌐 Requisitos No Funcionales
 
