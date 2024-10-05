@@ -93,15 +93,15 @@
 
 | **Nº de sprint** | **Tiempo estimado** | **Requisitos**                                                                  |                                                                                       
 |------------------|---------------------|---------------------------------------------------------------------------------|
-| 1                | 18.5                | - Definición de Usuario Cliente                                                                                       
-|                  |                     | - Definición de Usuario Gestor                                                                                                                                          
-|                  |                     | - Definición de Usuario Administrador                                                                                                                                   
-|                  |                     | - Registro y autenticación de usuarios (correo electrónico)                                                                                                             
-|                  |                     | - Gestión de contenido por parte del gestor (CRUD)                                                                                                                      
-|                  |                     | - Carga rápida del catálogo y del contenido                                                                                                                             
-|                  |                     | - Baja latencia en la reproducción de videos                                                                                                                            
-|                  |                     | - Disponibilidad 24/7.                                                                                                                                                  
-| 2                | 18                  | - Funciones de pausa, avance rápido y retroceso                                                                                                                         |
+| 1                | 18.5                 - Definición de Usuario Cliente                                                                                       
+|                  |                      - Definición de Usuario Gestor                                                                                                                                          
+|                  |                      - Definición de Usuario Administrador                                                                                                                                   
+|                  |                      - Registro y autenticación de usuarios (correo electrónico)                                                                                                             
+|                  |                      - Gestión de contenido por parte del gestor (CRUD)                                                                                                                      
+|                  |                      - Carga rápida del catálogo y del contenido                                                                                                                             
+|                  |                      - Baja latencia en la reproducción de videos                                                                                                                            
+|                  |                      - Disponibilidad 24/7.                                                                                                                                                  
+| 2                | 18                   - Funciones de pausa, avance rápido y retroceso                                                                                                                         |
 |                  |                     | - Cifrado de datos durante el almacenamiento y la transmisión (HTTPS).                                                                                                  |
 |                  |                     | - Gestión segura de la autenticación y los datos personales de los usuarios. (OAuth)                                                                                    |
 |                  |                     | - Interfaz de usuario intuitiva y fácil de usar                                                                                                                         |
