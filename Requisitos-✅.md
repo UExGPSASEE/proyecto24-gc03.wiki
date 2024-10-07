@@ -163,4 +163,38 @@
 | 1                | 18.5                | - Definición de Usuario Cliente <br> - Definición de Usuario Gestor <br> - Definición de Usuario Administrador <br> - Registro y autenticación de usuarios (correo electrónico) <br> - Gestión de contenido por parte del gestor (CRUD) <br> - Carga rápida del catálogo y del contenido <br> - Baja latencia en la reproducción de videos <br> - Disponibilidad 24/7 |
 | 2                | 18                  | - Funciones de pausa, avance rápido y retroceso <br> - Cifrado de datos durante el almacenamiento y la transmisión (HTTPS) <br> - Gestión segura de la autenticación y los datos personales de los usuarios (OAuth) <br> - Interfaz de usuario intuitiva y fácil de usar <br> - Recuperación de contraseñas <br> - Búsqueda avanzada por título, género, etc. |
 | 3                | 18.5                | - Funciones de volumen (subir, bajar, silenciar) <br> - Botón "Like" <br> - Capacidad para gestionar picos de tráfico sin afectar la calidad del servicio <br> - Funcionalidad "Mi Lista" (lista de favoritos) <br> - Categorías y géneros de contenido <br> - Adaptabilidad a diferentes tamaños de pantalla y dispositivos |
-| 4                | 19                  | - Listado de películas y series (y documentales con tags) <br> - Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.) <br> - Función de reproducción automática del siguiente episodio en series <br> - Subtítulos <br> - Reanudar videos por donde se dejó <br> - Compartir contenido en redes sociales <br> - Autenticación usando redes sociales (Google, etc.) <br> - Gestión de derechos de autor y distribución de contenido por región <br> - Políticas de privacidad claras para los usuarios |                                                           
+| 4                | 19                  | - Listado de películas y series (y documentales con tags) <br> - Descripciones detalladas del contenido (sinopsis, reparto, tráiler, etc.) <br> - Función de reproducción automática del siguiente episodio en series <br> - Subtítulos <br> - Reanudar videos por donde se dejó <br> - Compartir contenido en redes sociales <br> - Autenticación usando redes sociales (Google, etc.) <br> - Gestión de derechos de autor y distribución de contenido por región <br> - Políticas de privacidad claras para los usuarios |             
+
+# 💵 Viabilidad del Proyecto 
+
+**Número de sprints:** 4
+
+**Duración de sprints:** 1 semana
+
+**Número de horas máximas de Sprint:** 21h
+
+**Requisitos x sprint:**
+
+- Sprint 1: 8
+- Sprint 2: 6
+- Sprint 3: 6
+- Sprint 4: 9
+
+## Gráficos de viabilidad
+
+### Product Owner  
+![image](https://github.com/user-attachments/assets/c31a5148-eded-4651-972d-f6e21ce8d2ad)
+
+### Scrum master
+![image](https://github.com/user-attachments/assets/f49eff5d-5483-4e0b-9ee3-a4e47e64b060)
+
+### Programador Senior
+![image](https://github.com/user-attachments/assets/6aa46ec7-d874-4810-af3e-942018b8f329)
+
+### Programador Junior   
+![image](https://github.com/user-attachments/assets/d187013c-d054-4d5a-bacb-5e6a6d19b71e)
+
+### General
+![image](https://github.com/user-attachments/assets/bbd5e093-264c-422c-bf06-b0c0733adcd0)
+
+       
