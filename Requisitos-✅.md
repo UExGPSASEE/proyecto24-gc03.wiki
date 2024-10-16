@@ -96,18 +96,14 @@
 - **4c. Adaptabilidad a diferentes tamaños de pantalla y dispositivos**.
     - *Como usuario, quiero poder usar la aplicación en distintos dispositivos.*
 
-## 5. Escalabilidad (horizontal)
-- **5a. Infraestructura escalable para soportar crecimiento de usuarios, contenido y funcionalidades**.
-    - *Como administrador, quiero que la infraestructura sea escalable para poder aumentar su tamaño fácilmente.*
-
-## 6. Legal y Cumplimiento
-- **6a. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa)**.
+## 5. Legal y Cumplimiento
+- **5a. Cumplimiento con regulaciones de privacidad de datos (ej. GDPR en Europa)**.
     - *Como usuario, quiero que la aplicación cumpla con regulaciones de privacidad para que mis datos estén seguros.*
 
-- **6b. Gestión de derechos de autor y distribución de contenido por región**.
+- **5b. Gestión de derechos de autor y distribución de contenido por región**.
     - *Como usuario, quiero tener seguridad de que no se están vulnerando derechos de autor en la plataforma para tener confianza.*
 
-- **6c. Políticas de privacidad claras para los usuarios**.
+- **5c. Políticas de privacidad claras para los usuarios**.
     - *Como usuario, quiero poder tener acceso fácil a mi política de privacidad para conocer mis derechos.*
 
 # 🔗 Relaciones entre Requisitos
