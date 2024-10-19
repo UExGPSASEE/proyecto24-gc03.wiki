@@ -1,7 +1,10 @@
 # Informe Semana 1
 En esta primera semana, tras la presentación del proyecto, se planificó la herramienta que utilizaríamos para organizar el desarrollo y planificación, Notion. Esta aplicación nos sirve de borrador para desarrollar la documentación necesaria que después se pasara a limpio la wiki de GitHub.
+
 Se definió la empresa de desarrollo, el equipo de trabajo y se eligió el modelo de desarrollo, SCRUM, tras analizar las ventajas y desventajas de SCRUM vs UP.
+
 Posteriormente tras una idea (aun no propuesta), se hizo un borrador definiendo la idea inicial, que posteriormente se conocería como una aplicación similar a Netflix.
+
 Por último se investigó los requisitos que podíamos tener en un aplicación similar y se
 definió un borrador de los mismos.
 # Informe Semana 2
@@ -20,11 +23,16 @@ Por último, ese mismo lunes, definimos las relaciones entre los requisitos que 
 para seguir con las últimas tareas de la entrega.
 # Informe Semana 3
 En la tercera y última semana, comenzamos la sesión escribiendo los requisitos que definimos el lunes en formato de historias de usuario.
+
 Tras preguntar algunas dudas y aclarar conceptos en la reunión con el profesor, comenzamos a definir la prioridad de los diferentes requisitos, apoyándonos en el uso de bases de datos de Notion para clasificar los requisitos en base a su prioridad y que se ordenasen posteriormente de forma automática en base a esta prioridad, generándose así el Product Backlog.
+
 Luego, terminamos la sesión estimando el coste en base a unidad de tiempo de los
 requisitos anteriores siguiendo la estrategia de “Planning Poker”.
 Después, volvimos a reunirnos para trabajar el fin de semana previo a la entrega, donde el viernes comenzamos con la definición de la planificación del proyecto.
+
 Primero, tuvimos que realizar una serie de ajustes sobre las estimaciones hechas de requisitos y capacidad del equipo, dado que nos dimos cuenta de que habíamos sido poco realistas a la hora de definir la capacidad del equipo, por lo que lo ajustamos y finalmente quedo en una proporción razonable, en la cual dispondremos de 84 horas de trabajo entre todos los miembros del equipo a lo largo de los 4 Sprints, y los requisitos tendrían un coste en horas total de 74 horas, por lo que nos quedarían libres 10 horas de margen para poder solucionar imprevistos durante la implementación.
+
 Posteriormente durante esa misma tarde, culminamos nuestra sesión de trabajo definiendo la planificación de los sprints, qué historias de usuario del Product Backlog abarcaremos en cada uno de los 4, lo cual fue una labor muy sencilla al contar ya con la prioridad y el coste de cada uno de los requisito. Para cada sprint fueron asignados los requisitos en orden descendente de prioridad, implementándose los de mayor prioridad en el primero y los de menos en el último, controlando que estuvieran balanceadas las horas que se trabajaría en cada sprint.
+
 El día siguiente, el sábado por la mañana, terminamos las tareas restantes, introduciendo en Proyect Libre toda la planificación que hicimos durante la semana en Notion y Excel a esta herramienta, pasando todo el contenido de la entrega que teníamos en Notion a la wiki de GitHub, y redactando este mismo informe.
 # Informe Semana 4
