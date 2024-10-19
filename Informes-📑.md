@@ -65,7 +65,9 @@ En la reunión con el profesor, preguntamos sobre cómo deberíamos representar 
 - Cuánto va a durar cada requisito
 - Quién va a hacer qué requisito
 - Cuándo se van a hacer los requisitos
-- Cómo se representan las prioridades de los requisitos
+- Cómo se representan las prioridades de los requisitos.
+- Se estableció que son 4 sprints.
+- A la hora de priorizar los requisitos, también hay que priorizar los requisitos no funcionales.
 
 # Informe Semana 4
 
@@ -77,14 +79,14 @@ En la reunión con el profesor, preguntamos sobre cómo deberíamos representar 
 - Rubén Vázquez Angamarca
 
 ## 💡 Objetivo
-Comprensión y corrección de errores y resolución de dudas respecto a jira. 
+Comprensión y corrección de errores y resolución de dudas respecto a JIRA. 
 
 ## 📑 Descripción
 En esta reunión , comenzamos comentando con el profesor cosas que deberiamos mejorar de cara al futuro y errores que se cometieron en la fase de planificación, llegando a la conclusión de que tendriamos que haber expresado de forma mas explícita nuestros calculos de viabilidad, así como fuimos conscientes de que teníamos que añadir las actas de las reuniones a la wiki del repositorio. 
 
-Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre jira, fundamentalmente si debiamos indicar los enlaces entre las historias de usuario y cómo hacerlo, al ser lo último que nos faltaba por hacer. 
+Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre JIRA, fundamentalmente si debiamos indicar los enlaces entre las historias de usuario y cómo hacerlo, al ser lo último que nos faltaba por hacer. 
 
 ## ✍️ Decisiones tomadas
-- Empezar a incluir después de cada reunión informes de la misma a la wiki
+- Empezar a incluir después de cada reunión informes de la misma a la Wiki.
 - Expresar de forma mas explícita el trabajo realizado.
-- Incluir enlaces entre historias de usuario en jira 
+- Incluir enlaces entre historias de usuario en JIRA. 
