@@ -1,17 +1,29 @@
 # Informe Semana 1
+## Asistentes
+- Carlos Manzano Izquierdo
+- Daniel Torres Galindo
+- Ruth Torres Gallego
+- Rubén Vázquez Angamarca
+
+## Objetivo
+Comenzar con la planificación del proyecto, definiendo la empresa de desarrollo, el equipo de trabajo y el modelo de desarrollo.
+## Descripción
 En esta primera semana, tras la presentación del proyecto, se planificó la herramienta que utilizaríamos para organizar el desarrollo y planificación, Notion. Esta aplicación nos sirve de borrador para desarrollar la documentación necesaria que después se pasara a limpio la wiki de GitHub.
 
 Se definió la empresa de desarrollo, el equipo de trabajo y se eligió el modelo de desarrollo, SCRUM, tras analizar las ventajas y desventajas de SCRUM vs UP.
 
 Posteriormente tras una idea (aun no propuesta), se hizo un borrador definiendo la idea inicial, que posteriormente se conocería como una aplicación similar a Netflix.
 
-Por último se investigó los requisitos que podíamos tener en un aplicación similar y se
-definió un borrador de los mismos.
+Por último se investigó los requisitos que podíamos tener en un aplicación similar y se definió un borrador de los mismos.
+## Decisiones tomadas
+- Se estableció que la herramienta **Notion** se utilizaría como borrador para desarrollar la documentación necesaria, para posteriormente pasarlo a limpio en la **Wiki de GitHub**.
+- Se eligió **SCRUM** como modelo de desarrollo.
+
 # Informe Semana 2
 Después de tener la segunda práctica de la asignatura, seguimos completando tareas
 relacionadas con el desarrollo de la planificación.
 
-En primer lugar, durante la práctica , estimamos usando una hoja de cálculo la capacidad de los miembros del equipo.
+En primer lugar, durante la práctica, estimamos usando una hoja de cálculo la capacidad de los miembros del equipo.
 Dado que hasta la primera práctica de ASEE, el jueves de esa misma semana, no teníamos aún muy claro la estructura del producto software que se nos pedía implementar, esperamos hasta el lunes de la semana siguiente para comenzar a redefinir los requisitos una vez que ya teníamos hecha la descripción de los componentes exigida en ASEE.
 
 Tras un par de horas de trabajo el lunes, definimos definitivamente cuales iban a ser
