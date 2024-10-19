@@ -43,7 +43,7 @@ Durante la práctica pero antes de la reunión, estimamos usando una hoja de cá
 
 ## ✍️ Decisiones tomadas
 - Hacer el sprint review el miércoles y la planificación el jueves, laboratorios mixtos.
-- La capacidad del equipo se entrega en una tabla en la Wiki de GitHub.
+- La capacidad del equipo se puede hacer en un Excel pero se entrega en una tabla en la Wiki de GitHub.
 
 # Informe Semana 3
 ## 👥 Asistentes
