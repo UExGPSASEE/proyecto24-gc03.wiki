@@ -20,6 +20,13 @@ Por último se investigó los requisitos que podíamos tener en un aplicación s
 - Se eligió **SCRUM** como modelo de desarrollo.
 
 # Informe Semana 2
+## 👥 Asistentes
+- Javier Berrocal Olmeda
+- Carlos Manzano Izquierdo
+- Daniel Torres Galindo
+- Ruth Torres Gallego
+- Rubén Vázquez Angamarca
+
 Después de tener la segunda práctica de la asignatura, seguimos completando tareas
 relacionadas con el desarrollo de la planificación.
 
