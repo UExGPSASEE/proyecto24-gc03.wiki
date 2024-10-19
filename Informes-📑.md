@@ -5,7 +5,7 @@
 - Ruth Torres Gallego
 - Rubén Vázquez Angamarca
 
-## :bulb: Objetivo
+## 💡 Objetivo
 Comenzar con la planificación del proyecto, definiendo la empresa de desarrollo, el equipo de trabajo y el modelo de desarrollo.
 ## 📑 Descripción
 En esta primera semana, tras la presentación del proyecto, se planificó la herramienta que utilizaríamos para organizar el desarrollo y planificación, Notion. Esta aplicación nos sirve de borrador para desarrollar la documentación necesaria que después se pasara a limpio la wiki de GitHub.
@@ -15,7 +15,7 @@ Se definió la empresa de desarrollo, el equipo de trabajo y se eligió el model
 Posteriormente tras una idea (aun no propuesta), se hizo un borrador definiendo la idea inicial, que posteriormente se conocería como una aplicación similar a Netflix.
 
 Por último se investigó los requisitos que podíamos tener en un aplicación similar y se definió un borrador de los mismos.
-## :writing_hand: Decisiones tomadas
+## ✍️ Decisiones tomadas
 - Se estableció que la herramienta **Notion** se utilizaría como borrador para desarrollar la documentación necesaria, para posteriormente pasarlo a limpio en la **Wiki de GitHub**.
 - Se eligió **SCRUM** como modelo de desarrollo.
 
