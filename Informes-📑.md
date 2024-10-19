@@ -66,7 +66,7 @@ En la reunión con el profesor, preguntamos sobre cómo deberíamos representar 
 - Quién va a hacer qué requisito
 - Cuándo se van a hacer los requisitos
 - Cómo se representan las prioridades de los requisitos.
-- Se estableció que son 4 sprints.
+- Se estableció que en el proyecto habrá 4 sprints.
 - A la hora de priorizar los requisitos, también hay que priorizar los requisitos no funcionales.
 
 # Informe Semana 4
