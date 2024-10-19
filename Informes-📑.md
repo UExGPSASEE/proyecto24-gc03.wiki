@@ -68,3 +68,23 @@ En la reunión con el profesor, preguntamos sobre cómo deberíamos representar 
 - Cómo se representan las prioridades de los requisitos
 
 # Informe Semana 4
+
+## 👥 Asistentes
+- Javier Berrocal Olmeda
+- Carlos Manzano Izquierdo
+- Daniel Torres Galindo
+- Ruth Torres Gallego
+- Rubén Vázquez Angamarca
+
+## 💡 Objetivo
+Comprensión y corrección de errores y resolución de dudas respecto a jira. 
+
+## 📑 Descripción
+En esta reunión , comenzamos comentando con el profesor cosas que deberiamos mejorar de cara al futuro y errores que se cometieron en la fase de planificación, llegando a la conclusión de que tendriamos que haber expresado de forma mas explícita nuestros calculos de viabilidad, así como fuimos conscientes de que teníamos que añadir las actas de las reuniones a la wiki del repositorio. 
+
+Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre jira, fundamentalmente si debiamos indicar los enlaces entre las historias de usuario y cómo hacerlo, al ser lo último que nos faltaba por hacer. 
+
+## ✍️ Decisiones tomadas
+- Empezar a incluir después de cada reunión informes de la misma a la wiki
+- Expresar de forma mas explícita el trabajo realizado.
+- Incluir enlaces entre historias de usuario en jira 
