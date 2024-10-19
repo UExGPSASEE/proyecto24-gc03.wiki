@@ -7,12 +7,15 @@ definió un borrador de los mismos.
 # Informe Semana 2
 Después de tener la segunda práctica de la asignatura, seguimos completando tareas
 relacionadas con el desarrollo de la planificación.
+
 En primer lugar, durante la práctica , estimamos usando una hoja de cálculo la capacidad de los miembros del equipo.
 Dado que hasta la primera práctica de ASEE, el jueves de esa misma semana, no teníamos aún muy claro la estructura del producto software que se nos pedía implementar, esperamos hasta el lunes de la semana siguiente para comenzar a redefinir los requisitos una vez que ya teníamos hecha la descripción de los componentes exigida en ASEE.
+
 Tras un par de horas de trabajo el lunes, definimos definitivamente cuales iban a ser
 los requisitos que inicialmente conformarán el product backlog de nuestro proyecto,
 así como la granularidad de los mismos, definiendo requisitos épicos y las historias de
 usuario que compondrían a los mismos.
+
 Por último, ese mismo lunes, definimos las relaciones entre los requisitos que habíamos definido, y dejamos todo listo para consultar el día siguiente en la práctica con el profesor su opinión acerca del trabajo que habíamos realizado, así como recibir orientación
 para seguir con las últimas tareas de la entrega.
 # Informe Semana 3
