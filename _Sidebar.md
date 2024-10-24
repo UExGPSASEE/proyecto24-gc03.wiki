@@ -1,9 +1,32 @@
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki"> Home </a></h2></summary>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo">💼 Definición de la Empresa de Desarrollo</a></h3>
+<details> 
+<summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki"> Home </a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo" style="color:white;">💼 Definición de la Empresa de Desarrollo</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-del-equipo-de-trabajo">👥 Definición del Equipo de Trabajo</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-capacidad-del-equipo">👥 Capacidad del Equipo</a></h3>
 </details>
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-📑">Informes 📑</a></h2></summary></details>
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodología-🔄">Metodología 🔄</a></h2></summary></details>
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-✅">Requisitos ✅</a></h2></summary></details>
+
+<details> 
+<summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-📑">Informes 📑</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-1">Informe Semana 1</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-2">Informe Semana 2</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-3">Informe Semana 3</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-4">Informe Semana 4</a></h3>
+</details>
+
+<details> 
+<summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodología-🔄">Metodología 🔄</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodolog%C3%ADa-%F0%9F%94%84#-identificaci%C3%B3n-del-modelo-de-proceso-de-desarrollo">🛠 Identificación del Modelo de Proceso de Desarrollo</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodolog%C3%ADa-%F0%9F%94%84#%EF%B8%8F-definici%C3%B3n-del-proceso-de-desarrollo">⚙️ Definición del Proceso de Desarrollo</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodolog%C3%ADa-%F0%9F%94%84#-definici%C3%B3n-de-la-ideaproducto-a-desarrollar">💡 Definición de la Idea/Producto a Desarrollar</a></h3>
+</details>
+
+<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-✅">Requisitos ✅</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-requisitos-funcionales-e-historias-de-usuario">📝 Requisitos Funcionales e Historias de Usuario</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-requisitos-no-funcionales-e-historias-de-usuario">🌐 Requisitos No Funcionales e Historias de Usuario</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-relaciones-entre-requisitos">🔗 Relaciones entre Requisitos</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-prioridad-y-estimaci%C3%B3n-de-los-requisitos">🕒 Prioridad y Estimación de los Requisitos</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#%EF%B8%8F-planificaci%C3%B3n-de-los-sprint">🏃‍♂️ Planificación de los Sprint</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-viabilidad-del-proyecto">💵 Viabilidad del Proyecto</a></h3>
+</details>
+
 <details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA">JIRA</a></h2></summary></details>
