@@ -1,5 +1,5 @@
-- Home
-- Informes
-- Metodología
-- Requisitos
-- JIRA
+1.[Home](https://github.com/UExGPSASEE/proyecto24-gc03/wiki)
++ [Informes 📑](https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-📑)
++ [Metodología 🔄](https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Metodología-🔄)
++ [Requisitos ✅](https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-✅)
++ [JIRA](https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA)
