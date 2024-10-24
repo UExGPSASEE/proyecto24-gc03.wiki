@@ -10,3 +10,6 @@ El primer paso fue pasar los sprints del proyecto en ProjectLibre a JIRA. Ya que
 
 # Conectar con GitHub
 Para facilitar el desarrollo del proyecto, se utilizará la herramienta de GitHub conectada al proyecto en JIRA. Para ello, es necesario instalar la aplicación de **GitHub for JIRA** en el propio proyecto. Posteriormente, hay que hacer lo mismo pero con el IDE que se va a usar para el desarrollo.
+
+#Primer Sprint
+El siguiente paso en JIRA fue detallar el primer sprint durante el sprint planning. En esta reunión, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque es el ancargado del primer sprint.
