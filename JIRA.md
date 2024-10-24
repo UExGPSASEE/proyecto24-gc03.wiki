@@ -1,5 +1,5 @@
 # Introducción
-Se va a utilizar la herramienta de JIRA para gestionar el proyecto y sus sprints. 
+Se va a utilizar la herramienta de JIRA para gestionar el proyecto y sus sprints. Sin embargo, antes de comenzar con la gestión formal del proyecto, estuvimos explorando las funcionalidades de JIRA para familiarizarnos con su entorno (navegamos por la página web, revisamos cómo se crean las tareas, etc.) para entender bien cómo funciona la herramienta.
 
 # Desarrollo
 El primer paso fue pasar los sprints del proyecto en ProjectLibre a JIRA. Ya que son cuatro sprints y somos cuatro miembros en el equipo, nos repartimos el trabajo, cada uno pasaría a JIRA un sprint. La asignación fue la siguiente:
