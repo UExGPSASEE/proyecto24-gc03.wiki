@@ -29,9 +29,9 @@
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-viabilidad-del-proyecto">💵 Viabilidad del Proyecto</a></h3>
 </details>
 
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA">JIRA</a></h2></summary>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#introducci%C3%B3n">Introducción</a></h3>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#desarrollo">Desarrollo</a></h3>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#conectar-con-github">Conectar con GitHub</a></h3>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#primer-sprint">Primer Sprint</a></h3>
+<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA-%F0%9F%8C%90">JIRA</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA-%F0%9F%8C%90#-introducci%C3%B3n">💡 Introducción</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA-%F0%9F%8C%90#-desarrollo">📝 Desarrollo</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA-%F0%9F%8C%90#-conectar-con-github">🔗 Conectar con GitHub</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA-%F0%9F%8C%90#%EF%B8%8F-primer-sprint">🏃‍♂️ Primer Sprint</a></h3>
 </details>
