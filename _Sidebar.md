@@ -1,6 +1,6 @@
 <details> 
 <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki"> Home </a></h2></summary>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo"><code style="color : white">💼 Definición de la Empresa de Desarrollo</code></a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo">💼 Definición de la Empresa de Desarrollo</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-del-equipo-de-trabajo">👥 Definición del Equipo de Trabajo</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-capacidad-del-equipo">👥 Capacidad del Equipo</a></h3>
 </details>
@@ -29,4 +29,9 @@
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Requisitos-%E2%9C%85#-viabilidad-del-proyecto">💵 Viabilidad del Proyecto</a></h3>
 </details>
 
-<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA">JIRA</a></h2></summary></details>
+<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA">JIRA</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#introducci%C3%B3n">Introducción</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#desarrollo">Desarrollo</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#conectar-con-github">Conectar con GitHub</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/JIRA#primer-sprint">Primer Sprint</a></h3>
+</details>
