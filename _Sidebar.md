@@ -1,6 +1,6 @@
 <details> 
 <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki"> Home </a></h2></summary>
-<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo" style="color:white;">💼 Definición de la Empresa de Desarrollo</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-de-la-empresa-de-desarrollo"><code style="color : white">💼 Definición de la Empresa de Desarrollo</code></a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-definici%C3%B3n-del-equipo-de-trabajo">👥 Definición del Equipo de Trabajo</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki#-capacidad-del-equipo">👥 Capacidad del Equipo</a></h3>
 </details>
