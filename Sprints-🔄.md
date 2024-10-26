@@ -1,4 +1,4 @@
-# Sprint 1 1️⃣
+# Primer Sprint 1️⃣
 
 Al comenzar el sprint, el primer paso fue reunirnos para detallar el primer sprint durante el **sprint planning**. En esta reunión, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque es el encargado del primer sprint.
 
