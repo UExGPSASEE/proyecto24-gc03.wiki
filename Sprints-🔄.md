@@ -15,5 +15,5 @@ Durante el sprint planning, se decidió eliminar las siguientes historias de usu
 
 El motivo por el que se eliminaron, fue que estas historias de usuario realizan tareas que solo se llevan a cabo una vez se despliega la aplicación, por lo que no se pueden hacer en el primer sprint. 
 
-# 2️⃣Segundo Sprint
+# 2️⃣ Segundo Sprint
 
