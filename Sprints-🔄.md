@@ -23,6 +23,7 @@ En esta reunión se concluyó que algunas subtareas no habían podido ser implem
 El resto de tareas se habían implementado de manera correcta así que se podrá trabajar sobre ellas en las siguientes implementaciones.
 
 A continuación, se realizó el **sprint retrospective**, que principalmente se centró en cambiar la forma en la que habíamos estado trabajando con Github para acercarse más a lo que nos indicó el profesor de la asignatura en las prácticas. En resumen: los repositorios se limpiaron y se volvieron a hacer los commits y merges necesarios para devolver a las ramas a su estado correcto. Además, se creó una plantilla para subir los mensajes de commits y nos pusimos de acuerdo en cómo se iban a hacer los commits a partir de esta reunión.
+Es por este motivo que algunos commits aparecen después del sprint, pues se habían completado antes pero aún no se habían podido subir al repositorio.
 
 El siguiente paso sería la organización del segundo sprint. Por tanto, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque era quien tenía más experiencia en tratar con Jira y Project Libre, además de tener tiempo libre para hacer dicho traslado.
 
