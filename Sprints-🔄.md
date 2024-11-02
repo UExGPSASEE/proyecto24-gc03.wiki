@@ -20,7 +20,7 @@ El motivo por el que se eliminaron, fue que estas historias de usuario realizan 
 Al comenzar el sprint, el primer paso fue reunirnos para estudiar el primer sprint durante el **sprint review**.
 
 En esta reunión se concluyó que algunas subtareas no habían podido ser implementadas debido a falta de tiempo y a problemas con el repositorio. La tarea que no se pudo implementar fue la HU 3. Es por eso que decidimos trasladar esta tarea al segundo sprint.
-El resto de tareas se habían implementado de manera correcta así que se podrá trabajar sobre ellas en las siguientes implementaciones.
+El resto de tareas se habían implementado de manera correcta así que se podrá trabajar sobre ellas en las siguientes iteraciones.
 
 A continuación, se realizó el **sprint retrospective**, que principalmente se centró en cambiar la forma en la que habíamos estado trabajando con Github para acercarse más a lo que nos indicó el profesor de la asignatura en las prácticas. En resumen: los repositorios se limpiaron y se volvieron a hacer los commits y merges necesarios para devolver a las ramas a su estado correcto. Además, se creó una plantilla para subir los mensajes de commits y nos pusimos de acuerdo en cómo se iban a hacer los commits a partir de esta reunión.
 Es por este motivo que algunos commits aparecen después del sprint, pues se habían completado antes pero aún no se habían podido subir al repositorio.
