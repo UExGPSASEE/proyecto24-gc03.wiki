@@ -93,60 +93,47 @@ Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre JIRA, funda
 
 # Informe Semana 5
 
----
+## 👥 Asistentes
+- Javier Berrocal Olmeda
+- Carlos Manzano Izquierdo
+- Ruth Torres Gallego
+- Rubén Vázquez Angamarca
+Nota: el Producto Owner no pudo asistir a esta reunión por temas médicos.
 
-### Temas Principales
+## 💡 Objetivo
+Revisar problemas en la planificación y el uso de Git en el sprint actual, reorganizar el sprint backlog, evaluar el feedback de la entrega anterior y analizar mejoras en el uso de JIRA y GitHub Actions.
 
-La reunión del 6 de noviembre abordó varios puntos clave en la planificación y ejecución del proyecto, con énfasis en la mejora de procesos y la integración de herramientas para optimizar el flujo de trabajo. Aquí se detallan los temas discutidos y las acciones decididas.
+## 📑 Descripción
+En esta sesión, se abordaron los siguientes temas y propuestas de mejora para optimizar el flujo de trabajo:
 
----
+1. **Problemas con Git y planificación del sprint actual**:
+   - Se discutieron dificultades encontradas en la planificación de este sprint y en la gestión de ramas en Github, principalmente debidas a exámenes y proyectos de otras asignaturas, lo que hizo imposible terminar el trabajo a tiempo en algunos casos. Para asegurar la correcta ejecución del sprint, se acordó reorganizar el **sprint backlog** y ajustar las tareas según las prioridades y plazos establecidos.
 
-### Problemas en el Uso de Git y Planificación del Sprint Actual
+2. **Feedback y evaluación de la entrega anterior**:
+   - **Reflejo del proceso en JIRA**: En la entrega anterior habíamos olvidado hacer explícitos los pasos realizados para trasladar la planificación desde Project Libre a JIRA.
+   - **Calidad de las tareas de usuario**: Se identificó que las tareas de usuario pueden beneficiarse de explicaciones más detalladas. Para próximas entregas, cada tarea se documentará con mayor claridad y contexto.
+   - **Criterios de evaluación en entregas futuras**: Se comentó que la próxima evaluación tomará en cuenta la correcta estructura de ramas en Git, la trazabilidad entre JIRA y GitHub, y la conclusión de tareas en sprints pasados. Los errores señalados en esta entrega no se penalizarán nuevamente, siempre que se apliquen las mejoras indicadas.
 
-Durante este sprint, el equipo ha encontrado problemas relacionados tanto con el uso de Git como con la planificación. En consecuencia, se discutió la necesidad de revisar y reorganizar el **sprint backlog** para asegurar que las tareas actuales reflejen mejor los objetivos del sprint. La reorganización se centrará en ajustar prioridades y asegurar la trazabilidad entre tareas en **JIRA**, GitHub, y Project Libre.
+3. **Estructura de ramas en Git**:
+   - Se revisó la estructura de ramas empleada en los dos primeros sprints para confirmar que cumple con las pautas acordadas. Se mencionaron algunas dificultades técnicas en la corrección de ramas, que el equipo solucionará para optimizar la integración y evitar problemas futuros.
 
----
+4. **Automatización con GitHub Actions**:
+   - Para mejorar la eficiencia, se decidió implementar **GitHub Actions** que ejecuten compilaciones automáticas en cada `push` a las ramas `main` y `develop`.
+   - **Configuración específica para microservicios**: Cada microservicio contará con una acción de compilación propia, permitiendo un manejo independiente y una mayor facilidad para la detección de errores.
+   - **Máquina virtual para GitHub Actions**: Se considerará la configuración de una máquina virtual que soporte **Maven** (para backend) y **Node.js/npm** (para frontend), optimizando así el entorno de pruebas y automatización.
+   - **Devcontainers en Codespaces**: Se aclaró que el uso de devcontainers en Codespaces no generará penalización, ya que este repositorio no contiene código ni GitHub Actions.
 
-### Evaluación de la Entrega Anterior y Aspectos a Mejorar
+5. **Reajuste de fechas de sprint**:
+   - Para alinear mejor las entregas del proyecto con el calendario de la asignatura, se ajustaron las fechas de los sprints. Esto permitirá una organización más eficiente y una entrega ordenada y en línea con los plazos académicos.
 
-Se realizó una revisión crítica de la entrega pasada y se identificaron puntos de mejora clave:
+## ✍️ Decisiones tomadas
+- Reorganizar el **sprint backlog** para mejorar la planificación actual del sprint.
+- Documentar de manera más explícita los pasos de planificación trasladados desde Project Libre a JIRA.
+- Añadir motivaciones y justificaciones sobre el uso de JIRA en la documentación.
+- Mejorar la claridad y detalle en las explicaciones de cada tarea de usuario en JIRA.
+- Asegurar que la estructura de ramas en Git cumpla con las normas establecidas, revisando y corrigiendo cualquier problema en la gestión de ramas.
+- Implementar **GitHub Actions** para ejecutar compilaciones automáticas en cada `push` a `main` y `develop`, configurando compilaciones independientes para cada microservicio.
+- Utilizar una máquina virtual optimizada para **Maven** y **Node.js/npm** en GitHub Actions, para asegurar un entorno estable para la automatización.
+- Ajustar las fechas de los sprints para adaptarlas al calendario de entregas de la asignatura.
 
-- **Reflejo del Proceso en JIRA**: Debemos ser más explícitos al documentar el flujo de trabajo entre **Project Libre** y **JIRA**, especificando los pasos realizados para que cada etapa del proyecto quede claramente reflejada en ambas herramientas.
-  
-- **Motivaciones y Uso de JIRA**: Se comentó la importancia de justificar las decisiones en JIRA, incluyendo explicaciones detalladas sobre cómo y por qué se utiliza esta herramienta en el proyecto. En las próximas entregas, el equipo añadirá estas motivaciones para mejorar la comprensión del trabajo realizado.
-  
-- **Explicaciones en Tareas de Usuario**: Se observó que las tareas de usuario podrían beneficiarse de explicaciones más claras y completas. A partir de ahora, se pondrá especial atención en la redacción de estas tareas, proporcionando contexto y detalles para que su ejecución y propósito sean más evidentes.
-  
-- **Estructura de Ramas y Trazabilidad**: En el siguiente sprint, se valorará estrictamente la estructura de ramas en Git y la trazabilidad entre JIRA y GitHub. Esto incluye asegurar que no queden tareas incompletas de sprints anteriores. Cabe señalar que los errores penalizados en esta entrega no se evaluarán nuevamente en la siguiente, siempre que se hayan implementado las mejoras indicadas.
-
----
-
-### Estructura de Ramas en Git y Dificultades en la Corrección
-
-El equipo revisará la estructura de ramas seguida durante los dos primeros sprints para confirmar que cumple con el flujo de trabajo deseado y los estándares establecidos. Se mencionaron algunas dificultades técnicas que se están experimentando con la corrección de ramas, que serán analizadas para minimizar interrupciones en el flujo de trabajo y evitar futuros problemas de integración.
-
----
-
-### Integración de GitHub Actions
-
-Se estableció la configuración de **GitHub Actions** como un punto prioritario, con el objetivo de que la rama `main` y `develop` ejecuten compilaciones automáticas de código en cada `push`. Esto garantizará una revisión continua de calidad en cada actualización. Los aspectos específicos discutidos incluyeron:
-
-- **Compilación por Microservicio**: Se especificará una acción de compilación independiente para cada microservicio, lo que facilita el aislamiento y la gestión de errores en cada componente del proyecto.
-  
-- **Virtual Machine para GitHub Actions**: El equipo evaluará la posibilidad de utilizar una máquina virtual optimizada para este proyecto. Se considerarán opciones compatibles con **Maven** (para servicios backend) y **Node.js/npm** (para el frontend). Esta configuración proporcionará un entorno automatizado adecuado para la gestión y pruebas del proyecto.
-
-- **Devcontainers en Codespaces**: Se verificó que no existirá ningún problema de penalización por el uso previo de devcontainers en Codespaces, dado que ese repositorio no contiene código ni acciones.
-
----
-
-### Reajuste de Fechas de Sprint
-
-Finalmente, para asegurar una alineación adecuada con los plazos de entrega de la asignatura, se modificaron las fechas de los sprints actuales y futuros. Este ajuste permitirá que las entregas programadas coincidan de manera óptima con el calendario académico, garantizando un flujo de trabajo ordenado y ajustado a las expectativas del curso.
-
----
-
-### Conclusión
-
-Esta reunión ha permitido identificar mejoras significativas en la organización del equipo y en la integración de herramientas. El equipo se compromete a realizar cambios sustanciales en su documentación en JIRA, Git, y GitHub para mejorar la claridad, trazabilidad y justificación del trabajo realizado. Los próximos pasos se centrarán en la implementación de GitHub Actions para la automatización y el ajuste del sprint backlog, asegurando que todos los miembros del equipo comprendan y cumplan con los estándares propuestos. 
-
-La implementación de estas mejoras en las próximas entregas busca fortalecer la calidad del proyecto y la eficiencia del equipo en el cumplimiento de los objetivos del curso.
+Este informe refleja los cambios y mejoras discutidos en la reunión, y se compromete a optimizar tanto la planificación del proyecto como la eficiencia de las herramientas y documentación utilizadas.
