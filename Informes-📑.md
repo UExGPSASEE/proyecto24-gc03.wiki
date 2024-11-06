@@ -136,5 +136,3 @@ En esta sesión, se abordaron los siguientes temas y propuestas de mejora para o
 - Implementar **GitHub Actions** para ejecutar compilaciones automáticas en cada `push` a `main` y `develop`, configurando compilaciones independientes para cada microservicio.
 - Utilizar una máquina virtual optimizada para **Maven** y **Node.js/npm** en GitHub Actions, para asegurar un entorno estable para la automatización.
 - Ajustar las fechas de los sprints para adaptarlas al calendario de entregas de la asignatura.
-
-Este informe refleja los cambios y mejoras discutidos en la reunión, y se compromete a optimizar tanto la planificación del proyecto como la eficiencia de las herramientas y documentación utilizadas.
