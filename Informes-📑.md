@@ -98,6 +98,7 @@ Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre JIRA, funda
 - Carlos Manzano Izquierdo
 - Ruth Torres Gallego
 - Rubén Vázquez Angamarca  
+  
 Nota: el Product Owner no pudo asistir a esta reunión por temas médicos.
 
 ## 💡 Objetivo
