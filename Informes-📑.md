@@ -97,8 +97,8 @@ Tras aclarar todo esto, preguntamos algunas dudas que teniamos sobre JIRA, funda
 - Javier Berrocal Olmeda
 - Carlos Manzano Izquierdo
 - Ruth Torres Gallego
-- Rubén Vázquez Angamarca
-Nota: el Producto Owner no pudo asistir a esta reunión por temas médicos.
+- Rubén Vázquez Angamarca  
+Nota: el Product Owner no pudo asistir a esta reunión por temas médicos.
 
 ## 💡 Objetivo
 Revisar problemas en la planificación y el uso de Git en el sprint actual, reorganizar el sprint backlog, evaluar el feedback de la entrega anterior y analizar mejoras en el uso de JIRA y GitHub Actions.
