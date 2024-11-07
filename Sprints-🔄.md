@@ -34,3 +34,4 @@ Durante el sprint planning, se decidió eliminar las siguientes historias de usu
 
 Una vez eliminadas, cada miembro del equipo comenzó a trabajar por separado en sus subtareas.
 
+# 3️⃣ Tercer Sprint
