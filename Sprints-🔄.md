@@ -60,6 +60,6 @@ Durante el sprint planning, se revisaron y ajustaron las historias de usuario de
    - **HU-30 Integrar backend y frontend (Sprint 4)**: Con vistas al siguiente sprint, se planificó la integración de ambos lados del sistema. Se prepararán las bases de esta tarea para el sprint 4, asegurando una conectividad fluida entre backend y frontend.
    - **HU-31 Terminar páginas de gestión del frontend (Sprint 3)**: La finalización de las páginas de gestión en el frontend se añadió como una prioridad para el tercer sprint, para mejorar la funcionalidad de la interfaz y asegurar que todas las páginas necesarias de la aplicación ya estén definidas.
 
-## Decisiones Tomadas
+## Comienzo del sprint
 
 Con esta planificación, el equipo inició el trabajo en el tercer sprint.
