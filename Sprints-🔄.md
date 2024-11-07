@@ -35,3 +35,31 @@ Durante el sprint planning, se decidió eliminar las siguientes historias de usu
 Una vez eliminadas, cada miembro del equipo comenzó a trabajar por separado en sus subtareas.
 
 # 3️⃣ Tercer Sprint
+
+## Sprint Review
+
+Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas no completadas en el segundo sprint. Las tareas específicas que no se lograron finalizar incluyeron:
+
+- **HU-15 Volumen**: no se incluye dado que no es necesario según la tecnología que se usa para reproducir el contenido.
+- **HU-17 Capacidad para gestionar picos de tráfico**: el equipo decidió priorizar otras funcionalidades críticas sobre esta historia de usuario.
+- **HU-19 Categorías**: Las categorías, como se explicó anteriormente, ya se realizaron en el sprint anterior.
+
+## Sprint Planning
+
+Durante el sprint planning, se revisaron y ajustaron las historias de usuario del backlog para el tercer sprint:
+
+1. **Historias de Usuario Eliminadas**:
+   - **HU-15 Volumen**.
+   - **HU-17 Capacidad para gestionar picos de tráfico**.
+   - **HU-19 Categorías**.
+
+2. **Historias de Usuario a Reincluir**:
+   - **HU-13 Recuperación de contraseñas**: Esta funcionalidad no fue completada en el segundo sprint y se reincorpora al tercer sprint para asegurar su finalización.
+
+3. **Nuevas Historias de Usuario Añadidas**:
+   - **HU-30 Integrar backend y frontend (Sprint 4)**: Con vistas al siguiente sprint, se planificó la integración de ambos lados del sistema. Se prepararán las bases de esta tarea para el sprint 4, asegurando una conectividad fluida entre backend y frontend.
+   - **HU-31 Terminar páginas de gestión del frontend (Sprint 3)**: La finalización de las páginas de gestión en el frontend se añadió como una prioridad para el tercer sprint, para mejorar la funcionalidad de la interfaz y asegurar que todas las páginas necesarias de la aplicación ya estén definidas.
+
+## Decisiones Tomadas
+
+Con esta planificación, el equipo inició el trabajo en el tercer sprint.
