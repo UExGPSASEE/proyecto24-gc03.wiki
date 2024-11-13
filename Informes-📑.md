@@ -139,8 +139,6 @@ En esta sesión, se abordaron los siguientes temas y propuestas de mejora para o
 
 # Informe Semana 6 - Reunión del 06/11
 
----
-
 ## 👥 Asistentes
 - Javier Berrocal Olmeda
 - Carlos Manzano Izquierdo
@@ -148,12 +146,8 @@ En esta sesión, se abordaron los siguientes temas y propuestas de mejora para o
 - Ruth Torres Gallego
 - Rubén Vázquez Angamarca
 
----
-
 ## 💡 Objetivo
 Realizar un seguimiento del desarrollo de los sprints actuales y revisar el estado general del proyecto, asegurando que todas las tareas y objetivos se mantengan en la línea de tiempo establecida.
-
----
 
 ## 📑 Descripción
 En esta reunión breve, se revisaron los avances realizados en el sprint en curso y se confirmó que el desarrollo de los sprints sigue el cronograma planificado. Los miembros del equipo están cumpliendo con las tareas asignadas, y no se reportaron retrasos significativos en el desarrollo.
@@ -162,12 +156,8 @@ El equipo discutió el estado de las **GitHub Actions** y revisó los workflows 
 
 No surgieron nuevas tareas o ajustes en la planificación, y se acordó continuar avanzando según la organización establecida.
 
----
-
 ## ✍️ Decisiones tomadas
 - Mantener el ritmo de desarrollo actual, dado que los sprints avanzan según el plan sin incidentes.
 - Continuar usando GitHub Actions en las ramas principales para gestionar los workflows automáticos en el desarrollo.
-
----
 
 Esta reunión confirmó que el equipo mantiene un progreso constante y organizado, con todos los sprints y objetivos en curso.
