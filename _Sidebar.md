@@ -37,4 +37,6 @@
 
 <details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84">Sprints 🔄</a></h2></summary>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84#1%EF%B8%8F%E2%83%A3-primer-sprint">1️⃣ Primer Sprint</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84#2%EF%B8%8F%E2%83%A3-segundo-sprint">2️⃣ Segundo Sprint</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84#3%EF%B8%8F%E2%83%A3-tercer-sprint">3️⃣ Tercer Sprint</a></h3>
 </details>
