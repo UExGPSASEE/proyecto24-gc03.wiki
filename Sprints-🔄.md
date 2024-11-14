@@ -63,3 +63,32 @@ Durante el sprint planning, se revisaron y ajustaron las historias de usuario de
 ## Comienzo del sprint
 
 Con esta planificación, el equipo inició el trabajo en el tercer sprint.
+
+# 4️⃣ Cuarto Sprint
+
+## Sprint Planning
+
+En el sprint planning para el cuarto sprint, el equipo revisó y ajustó el sprint backlog, eliminando y añadiendo tareas para optimizar el avance hacia los objetivos del proyecto. La planificación se realizó con el fin de mejorar la eficiencia y asegurar que las funcionalidades se alineen con los recursos y capacidades actuales del equipo.
+
+### Historias de Usuario Eliminadas del Sprint Backlog
+
+Se tomaron varias decisiones estratégicas para reducir la carga de tareas eliminando historias de usuario que ya estaban cubiertas en iteraciones previas o que resultaron innecesarias o demasiado complejas para esta etapa:
+
+- **HU-21**: Eliminada del sprint backlog, ya que se considera que no aporta valor adicional al proyecto en esta fase.
+- **HU-22**: Eliminada porque su funcionalidad ya fue cubierta en iteraciones anteriores.
+- **HU-23, HU-24, HU-25, HU-26**: Estas historias fueron eliminadas debido a que sus funcionalidades ya están cubiertas a través de la integración de la API de YouTube, que satisface los requisitos planteados.
+- **HU-27**: Se decidió eliminar esta historia de usuario porque implementarla requeriría el uso de las API de cada red social, lo cual añadiría una complejidad innecesaria al proyecto.
+- **HU-28**: Eliminada debido a que complica en exceso la arquitectura del sistema, desviando el enfoque del proyecto de su objetivo central.
+
+### Historias de Usuario No Completadas en el Sprint Anterior y Añadidas a Este Sprint
+
+Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprint y se consideró prioritario reincorporarlas en este sprint:
+
+- **HU-31 Terminar páginas de gestión del frontend**: Esta historia de usuario, que se refiere a la finalización de las páginas de gestión en el frontend, se añadió nuevamente al backlog de este sprint debido a su relevancia para la funcionalidad general de la aplicación.
+
+## Decisiones Tomadas
+
+1. **Optimización del Sprint Backlog**: Se eliminaron varias historias de usuario (HU-21, HU-22, HU-23, HU-24, HU-25, HU-26, HU-27, y HU-28) para reducir la carga de tareas y mantener el enfoque en los objetivos esenciales del proyecto.
+2. **Incorporación de HU-31**: Reintegrar esta historia de usuario para asegurar la finalización de las páginas de gestión en el frontend, aspecto clave para la presentación del proyecto y la experiencia de usuario.
+
+Con esta planificación, el equipo avanzará en el cuarto sprint centrado en consolidar las funcionalidades críticas y mejorar la estructura de la aplicación, optimizando los esfuerzos para garantizar una entrega alineada con los objetivos establecidos.
