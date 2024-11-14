@@ -84,7 +84,7 @@ Se tomaron varias decisiones estratégicas para reducir la carga de tareas elimi
 
 Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprint y se consideró prioritario reincorporarlas en este sprint:
 
-- **HU-31 Terminar páginas de gestión del frontend**: Esta historia de usuario, que se refiere a la finalización de las páginas de gestión en el frontend, se añadió nuevamente al backlog de este sprint debido a su relevancia para la funcionalidad general de la aplicación.
+- **HU-31 Terminar páginas de gestión del frontend**: Esta historia de usuario se añadió al sprint 4 porque no dio tiempo a terminarla en el sprint 3.
 
 ## Decisiones Tomadas
 
