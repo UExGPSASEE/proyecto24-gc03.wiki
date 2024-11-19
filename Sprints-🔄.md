@@ -69,6 +69,7 @@ Con esta planificación, el equipo inició el trabajo en el tercer sprint.
 ## Sprint Planning
 
 En el sprint planning para el cuarto sprint, el equipo revisó y ajustó el sprint backlog, eliminando y añadiendo tareas para optimizar el avance hacia los objetivos del proyecto. La planificación se realizó con el fin de mejorar la eficiencia y asegurar que las funcionalidades se alineen con los recursos y capacidades actuales del equipo.
+El día 19/11/2024 recibimos la noticia de que la fecha de entrega se había retrasado al domingo 24, lo cual nos dio algo más de tiempo para lograr entregar el proyecto a tiempo.
 
 ### Historias de Usuario Eliminadas del Sprint Backlog
 
