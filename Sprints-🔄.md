@@ -91,5 +91,6 @@ Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprin
 
 1. **Optimización del Sprint Backlog**: Se eliminaron varias historias de usuario (HU-21, HU-22, HU-23, HU-24, HU-25, HU-26, HU-27, y HU-28) para reducir la carga de tareas y mantener el enfoque en los objetivos esenciales del proyecto.
 2. **Incorporación de HU-31**: Reintegrar esta historia de usuario para asegurar la finalización de las páginas de gestión en el frontend, aspecto clave para la presentación del proyecto y la experiencia de usuario.
+3. Implementar las Github Actions.
 
 Con esta planificación, el equipo avanzará en el cuarto sprint centrado en consolidar las funcionalidades críticas y mejorar la estructura de la aplicación, optimizando los esfuerzos para garantizar una entrega alineada con los objetivos establecidos.
