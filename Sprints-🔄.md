@@ -2,7 +2,7 @@
 
 Al comenzar el sprint, el primer paso fue reunirnos para detallar el primer sprint durante el **sprint planning**. 
 
-### Sprint Planning
+## Sprint Planning
 
 En esta reunión, en primer lugar, se organizó la estructura de repositorios que seguiría el proyecto, decidiéndose que se crearía un repositorio privado para cada microservicio, y este repositorio público el cual nos fue asignado, se mantendría para llevar a cabo aquí la documentación del proyecto. 
 
@@ -17,17 +17,17 @@ Durante el sprint planning, se decidió eliminar las siguientes historias de usu
 
 El motivo por el que se eliminaron, fue que estas historias de usuario realizan tareas que solo se llevan a cabo una vez se despliega la aplicación, por lo que no se pueden hacer en el primer sprint. 
 
-### Sprint Review
+## Sprint Review
 En esta reunión se concluyó que algunas subtareas no habían podido ser implementadas debido a falta de tiempo y a problemas con el repositorio. La tarea que no se pudo implementar fue la **HU 5. Gestión del contenido por parte del Gestor**. Es por eso que decidimos trasladar esta tarea al segundo sprint.
 El resto de tareas se habían implementado de manera correcta así que se podrá trabajar sobre ellas en las siguientes iteraciones.
 
-### Sprint Retrospective
+## Sprint Retrospective
 A continuación, se realizó el **sprint retrospective**, que principalmente se centró en cambiar la forma en la que habíamos estado trabajando con Github para acercarse más a lo que nos indicó el profesor de la asignatura en las prácticas. En resumen: los repositorios se limpiaron y se volvieron a hacer los commits y merges necesarios para devolver a las ramas a su estado correcto. Además, se creó una plantilla para subir los mensajes de commits y nos pusimos de acuerdo en cómo se iban a hacer los commits a partir de esta reunión.
 Es por este motivo que algunos commits aparecen después del sprint, pues se habían completado antes pero aún no se habían podido subir al repositorio.
 
 # 2️⃣ Segundo Sprint
 
-### Sprint Planning
+## Sprint Planning
 El siguiente paso sería la organización del segundo sprint. Por tanto, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque era quien tenía más experiencia en tratar con Jira y Project Libre, además de tener tiempo libre para hacer dicho traslado.
 
 Durante el sprint planning, se decidió eliminar las siguientes historias de usuario:
@@ -41,13 +41,13 @@ Una vez eliminadas, cada miembro del equipo comenzó a trabajar por separado en 
 
 Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas no completadas en el segundo sprint. Las tareas específicas que no se lograron finalizar incluyeron:
 
-- **HU 15. Funciones de volumen (subir, bajar, silenciar)**: 
-- **HU 17. Capacidad para gestionar picos de tráfico**: 
-- **HU 19. Categorías y generos de contenido**: 
+   - **HU 13. Recuperación de contraseñas**: esta historia de usuario era más complicada y larga de lo que parecia y no se pudo completar en este sprint.
 
 # 3️⃣ Tercer Sprint
 
 ## Sprint Planning
+
+El siguiente paso sería la organización del tercer sprint. Por tanto, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque era quien tenía más experiencia en tratar con Jira y Project Libre, además de tener tiempo libre para hacer dicho traslado.
 
 Durante el sprint planning, se revisaron y ajustaron las historias de usuario del backlog para el tercer sprint:
 
@@ -60,18 +60,16 @@ Durante el sprint planning, se revisaron y ajustaron las historias de usuario de
    - **HU 13. Recuperación de contraseñas**: Esta funcionalidad no fue completada en el segundo sprint y se reincorpora al tercer sprint para asegurar su finalización.
 
 ### 3. **Nuevas Historias de Usuario Añadidas**:
-   - **HU-30 Integrar backend y frontend (Sprint 4)**: Con vistas al siguiente sprint, se planificó la integración de ambos lados del sistema. Se prepararán las bases de esta tarea para el sprint 4, asegurando una conectividad fluida entre backend y frontend.
-   - **HU-31 Terminar páginas de gestión del frontend (Sprint 3)**: La finalización de las páginas de gestión en el frontend se añadió como una prioridad para el tercer sprint, para mejorar la funcionalidad de la interfaz y asegurar que todas las páginas necesarias de la aplicación ya estén definidas.
-
-## Comienzo del sprint
+   - **HU 30. Integrar backend y frontend (Sprint 4)**: Con vistas al siguiente sprint, se planificó la integración de ambos lados del sistema. Se prepararán las bases de esta tarea para el sprint 4, asegurando una conectividad fluida entre backend y frontend.
+   - **HU 31. Terminar páginas de gestión del frontend (Sprint 3)**: La finalización de las páginas de gestión en el frontend se añadió como una prioridad para el tercer sprint, para mejorar la funcionalidad de la interfaz y asegurar que todas las páginas necesarias de la aplicación ya estén definidas.
 
 Con esta planificación, el equipo inició el trabajo en el tercer sprint.
 
-# 4️⃣ Cuarto Sprint
-
 ## Sprint Review
 Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas no completadas en el tercer sprint.
-   - **HU-31 Terminar páginas de gestión del frontend**: Esta historia de usuario se añadió al sprint 4 porque no dio tiempo a terminarla en el sprint 3. Además, eran necesarias más páginas de frontend no añadidas en el tercer sprint.
+   - **HU 31. Terminar páginas de gestión del frontend**: durante la realización de esta historia de usuario, nos percatamos de que se necesitarían más páginas frontend de las que habíamos planificado para el siguiente sprint, por lo que no se podría terminar en este sprint.
+
+# 4️⃣ Cuarto Sprint
 
 ## Sprint Planning
 
@@ -79,23 +77,21 @@ En el sprint planning para el cuarto sprint, el equipo revisó y ajustó el spri
 El día 19/11/2024 recibimos la noticia de que la fecha de entrega se había retrasado al domingo 24, lo cual nos dio algo más de tiempo para lograr entregar el proyecto a tiempo.
 El día 20/11/2024 leímos la respuesta del profesor que nos indicaba que las horas registradas en Jira no estaban bien configuradas, así que lo corregimos en este dia.
 
-### Historias de Usuario Eliminadas del Sprint Backlog
+### 1. **Historias de Usuario Eliminadas**:
 
 Se tomaron varias decisiones estratégicas para reducir la carga de tareas eliminando historias de usuario que ya estaban cubiertas en iteraciones previas o que resultaron innecesarias o demasiado complejas para esta etapa:
 
 - **HU 21. Listado de películas y series (y documentales (con tags))**: Eliminada del sprint backlog, ya que se considera que no aporta valor adicional al proyecto en esta fase.
 - **HU 22. Descripciones detalladas del contenido**: Eliminada porque su funcionalidad ya fue cubierta en iteraciones anteriores.
 - **HU 23. Función de reproducción automática del siguiente episodio, HU 24. Subtítulos, HU 25. Reanudar videos por donde se dejó, HU 26. Compartir contenido en redes sociales**: Estas historias fueron eliminadas debido a que sus funcionalidades ya están cubiertas a través de la integración de la API de YouTube, que satisface los requisitos planteados.
-- **HU-27**: Se decidió eliminar esta historia de usuario porque implementarla requeriría el uso de las API de cada red social, lo cual añadiría una complejidad innecesaria al proyecto.
-- **HU-28**: Eliminada debido a que complica en exceso la arquitectura del sistema, desviando el enfoque del proyecto de su objetivo central.
+- **HU 27. Autenticación usando redes sociales**: Se decidió eliminar esta historia de usuario porque implementarla requeriría el uso de las API de cada red social, lo cual añadiría una complejidad innecesaria al proyecto.
+- **HU 28. Gestión de derechos de autor y distribución de contenido por región**: Eliminada debido a que complica en exceso la arquitectura del sistema, desviando el enfoque del proyecto de su objetivo central.
 
-### Historias de Usuario No Completadas en el Sprint Anterior y Añadidas a Este Sprint
+### 2. **Historias de Usuario a Reincluir**:
 
-Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprint y se consideró prioritario reincorporarlas en este sprint:
+Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprint y se consideró prioritario reincorporarlas en este sprint. Además, también se reincorporaron algunas historias de usuario desde el backlog:
 
-- **HU-31 Terminar páginas de gestión del frontend**.
-
-### Historias de Usuario Reincluidas desde el Backlog
+   - **HU 31 Terminar páginas de gestión del frontend**: esta historia de usuario se añadió al cuarto sprint porque no dio tiempo a terminarla en el tercer sprint. Además, eran necesarias más páginas de frontend no añadidas en el tercer sprint.
    - **HU 14. Búsqueda avanzada**: una vez implementadas las categorías plenamente, se podrá implementar una búsqueda avanzada de los contenidos.
    - **HU 30. Integrar backend y frontend**: esta historia de usuario ya estaba planificada para el cuarto sprint, ya que sería en este sprint cuando se integraría backend y frontend de todos los componentes. 
 
