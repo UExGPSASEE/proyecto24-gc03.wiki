@@ -11,9 +11,9 @@ Por lo tanto, se procedió a crear los repositorios privados y a insertar en cad
 Luego, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque es el encargado del primer sprint.
 
 Durante el sprint planning, se decidió eliminar las siguientes historias de usuario:
-- HU 6. Carga rápida del catálogo y del contenido
-- HU 7. Baja latencia en la reproducción de videos
-- HU 8. Disponibilidad 24/7
+   - HU 6. Carga rápida del catálogo y del contenido
+   - HU 7. Baja latencia en la reproducción de videos
+   - HU 8. Disponibilidad 24/7
 
 El motivo por el que se eliminaron, fue que estas historias de usuario realizan tareas que solo se llevan a cabo una vez se despliega la aplicación, por lo que no se pueden hacer en el primer sprint. 
 
@@ -31,9 +31,9 @@ Es por este motivo que algunos commits aparecen después del sprint, pues se hab
 El siguiente paso sería la organización del segundo sprint. Por tanto, definimos las subtareas del sprint y asignamos un miembro a cada tarea. Esta planificación se realizó primero en Project Libre y después se trasladó a Jira. El traslado lo realizó el Scrum Master porque era quien tenía más experiencia en tratar con Jira y Project Libre, además de tener tiempo libre para hacer dicho traslado.
 
 Durante el sprint planning, se decidió eliminar las siguientes historias de usuario:
-- **HU 9. Funciones de pausa, avance rápido y retroceso**, porque habíamos cambiado la forma de insertar los vídeos y por tanto ya no era aplicable.
-- **HU 11. OAuth**, porque consideramos que era mejor centrarse en otros aspectos.
-- **HU 14. Búsqueda avanzada**, se **sustituyó por HU 19. Categorías y generos de contenido** porque decidimos que la búsqueda avanzada podríamos hacerla mejor al tener las etiquetas ya creadas, por lo que se dejó para el siguiente sprint.
+   - **HU 9. Funciones de pausa, avance rápido y retroceso**, porque habíamos cambiado la forma de insertar los vídeos y por tanto ya no era aplicable.
+   - **HU 11. OAuth**, porque consideramos que era mejor centrarse en otros aspectos.
+   - **HU 14. Búsqueda avanzada**, se **sustituyó por HU 19. Categorías y generos de contenido** porque decidimos que la búsqueda avanzada podríamos hacerla mejor al tener las etiquetas ya creadas, por lo que se dejó para el siguiente sprint.
 
 Una vez eliminadas, cada miembro del equipo comenzó a trabajar por separado en sus subtareas.
 
@@ -69,6 +69,9 @@ Con esta planificación, el equipo inició el trabajo en el tercer sprint.
 Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas no completadas en el tercer sprint.
    - **HU 31. Terminar páginas de gestión del frontend**: durante la realización de esta historia de usuario, nos percatamos de que se necesitarían más páginas frontend de las que habíamos planificado para el siguiente sprint, por lo que no se podría terminar en este sprint.
 
+## Sprint Retrospective
+Durante este sprint nos dimos de cuenta de varios fallos que se habían cometido en sprints anteriores, por lo que fue necesario crear una nueva rama en cada repositorio de GitHub, llamada **BugFix**, en donde se realizarían las distintas correcciones de errores.
+
 # 4️⃣ Cuarto Sprint
 
 ## Sprint Planning
@@ -81,11 +84,11 @@ El día 20/11/2024 leímos la respuesta del profesor que nos indicaba que las ho
 
 Se tomaron varias decisiones estratégicas para reducir la carga de tareas eliminando historias de usuario que ya estaban cubiertas en iteraciones previas o que resultaron innecesarias o demasiado complejas para esta etapa:
 
-- **HU 21. Listado de películas y series (y documentales (con tags))**: Eliminada del sprint backlog, ya que se considera que no aporta valor adicional al proyecto en esta fase.
-- **HU 22. Descripciones detalladas del contenido**: Eliminada porque su funcionalidad ya fue cubierta en iteraciones anteriores.
-- **HU 23. Función de reproducción automática del siguiente episodio, HU 24. Subtítulos, HU 25. Reanudar videos por donde se dejó, HU 26. Compartir contenido en redes sociales**: Estas historias fueron eliminadas debido a que sus funcionalidades ya están cubiertas a través de la integración de la API de YouTube, que satisface los requisitos planteados.
-- **HU 27. Autenticación usando redes sociales**: Se decidió eliminar esta historia de usuario porque implementarla requeriría el uso de las API de cada red social, lo cual añadiría una complejidad innecesaria al proyecto.
-- **HU 28. Gestión de derechos de autor y distribución de contenido por región**: Eliminada debido a que complica en exceso la arquitectura del sistema, desviando el enfoque del proyecto de su objetivo central.
+   - **HU 21. Listado de películas y series (y documentales (con tags))**: Eliminada del sprint backlog, ya que se considera que no aporta valor adicional al proyecto en esta fase.
+   - **HU 22. Descripciones detalladas del contenido**: Eliminada porque su funcionalidad ya fue cubierta en iteraciones anteriores.
+   - **HU 23. Función de reproducción automática del siguiente episodio, HU 24. Subtítulos, HU 25. Reanudar videos por donde se dejó, HU 26. Compartir contenido en redes sociales**: Estas historias fueron eliminadas debido a que sus funcionalidades ya están cubiertas a través de la integración de la API de YouTube, que satisface los requisitos planteados.
+   - **HU 27. Autenticación usando redes sociales**: Se decidió eliminar esta historia de usuario porque implementarla requeriría el uso de las API de cada red social, lo cual añadiría una complejidad innecesaria al proyecto.
+   - **HU 28. Gestión de derechos de autor y distribución de contenido por región**: Eliminada debido a que complica en exceso la arquitectura del sistema, desviando el enfoque del proyecto de su objetivo central.
 
 ### 2. **Historias de Usuario a Reincluir**:
 
@@ -102,3 +105,9 @@ Algunas tareas planificadas previamente no fueron finalizadas en el tercer sprin
 3. Implementar las Github Actions.
 
 Con esta planificación, el equipo avanzará en el cuarto sprint centrado en consolidar las funcionalidades críticas y mejorar la estructura de la aplicación, optimizando los esfuerzos para garantizar una entrega alineada con los objetivos establecidos.
+
+## Sprint Review
+Una vez revisado todo el proyecto, y que todos los componentes eran plenamente funcionales, se entregó el proyecto en la correspondiente tarea del campus virtual.
+
+## Sprint Retrospective
+Durante este sprint nos dimos de cuenta de varios fallos que se habían cometido en sprints anteriores, por lo que fue necesario realizar muchas correcciones de errores en las ramas **BugFix** de los repositorios.
