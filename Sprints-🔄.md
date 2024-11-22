@@ -25,6 +25,13 @@ El resto de tareas se habían implementado de manera correcta así que se podrá
 A continuación, se realizó el **sprint retrospective**, que principalmente se centró en cambiar la forma en la que habíamos estado trabajando con Github para acercarse más a lo que nos indicó el profesor de la asignatura en las prácticas. En resumen: los repositorios se limpiaron y se volvieron a hacer los commits y merges necesarios para devolver a las ramas a su estado correcto. Además, se creó una plantilla para subir los mensajes de commits y nos pusimos de acuerdo en cómo se iban a hacer los commits a partir de esta reunión.
 Es por este motivo que algunos commits aparecen después del sprint, pues se habían completado antes pero aún no se habían podido subir al repositorio.
 
+## Informes
+
+![imagen](https://github.com/user-attachments/assets/42aed54b-8a2c-404f-bc8a-676e68b44e7e)
+
+![imagen](https://github.com/user-attachments/assets/9c00da8a-79f0-4f7d-a82c-9572855ae6d9)
+
+
 # 2️⃣ Segundo Sprint
 
 ## Sprint Planning
@@ -42,6 +49,13 @@ Una vez eliminadas, cada miembro del equipo comenzó a trabajar por separado en 
 Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas no completadas en el segundo sprint. Las tareas específicas que no se lograron finalizar incluyeron:
 
    - **HU 13. Recuperación de contraseñas**: esta historia de usuario era más complicada y larga de lo que parecia y no se pudo completar en este sprint.
+
+## Informes
+
+![imagen](https://github.com/user-attachments/assets/1052dc4d-5227-41f6-b8ac-3f960ffb41b8)
+
+![imagen](https://github.com/user-attachments/assets/a1be045a-e13f-425b-9a65-007c6f78830b)
+
 
 # 3️⃣ Tercer Sprint
 
@@ -71,6 +85,12 @@ Durante el sprint review, se llevó a cabo un análisis exhaustivo de las tareas
 
 ## Sprint Retrospective
 Durante este sprint nos dimos de cuenta de varios fallos que se habían cometido en sprints anteriores, por lo que fue necesario crear una nueva rama en cada repositorio de GitHub, llamada **BugFix**, en donde se realizarían las distintas correcciones de errores.
+
+## Informes
+
+![image](https://github.com/user-attachments/assets/c7b2bd2c-4461-4f60-abf4-ebb1ce774b22)
+
+![image-1](https://github.com/user-attachments/assets/996c9981-a607-4b63-bb4c-f42eaadb5404)
 
 # 4️⃣ Cuarto Sprint
 
@@ -111,3 +131,9 @@ Una vez revisado todo el proyecto, y que todos los componentes eran plenamente f
 
 ## Sprint Retrospective
 Durante este sprint nos dimos de cuenta de varios fallos que se habían cometido en sprints anteriores, por lo que fue necesario realizar muchas correcciones de errores en las ramas **BugFix** de los repositorios.
+
+## Informes
+
+![image](https://github.com/user-attachments/assets/54d562a0-e0f2-44d7-beaa-a898077e4226)
+
+![image-1](https://github.com/user-attachments/assets/741ad626-66d5-476a-bf07-eae7567e4b1b)
