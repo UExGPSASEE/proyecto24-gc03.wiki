@@ -2,76 +2,81 @@
 
 ## 1. Introducción
 
-Este informe describe el proceso de implementación de **GitHub Actions** para la automatización de la integración continua (CI) en el proyecto de **Next.js**. El objetivo principal fue configurar un flujo de trabajo que automatizara las tareas de instalación de dependencias, ejecución de pruebas y construcción de la aplicación. Esto tiene como fin mejorar la eficiencia del desarrollo, garantizando la calidad del código mediante pruebas automatizadas antes de la integración.
+Este informe describe el proceso de implementación de **GitHub Actions** para la automatización de la integración continua (CI) en un proyecto que utiliza **Next.js** y un repositorio configurado con **Maven**. En un primer momento, se intentó integrar GitHub Actions en un repositorio Maven, lo que causó varios errores. Posteriormente, se resolvieron los problemas y se configuró el flujo de trabajo correctamente para el proyecto de **Next.js**.
+
+El objetivo de esta integración era automatizar tareas clave del ciclo de vida del desarrollo, como la instalación de dependencias, la ejecución de pruebas y la construcción del proyecto, mejorando así la eficiencia y la calidad del código.
 
 ## 2. Objetivos del Proyecto
 
-El principal objetivo de esta implementación fue integrar **GitHub Actions** al flujo de trabajo del equipo, con el fin de automatizar las siguientes tareas dentro del proceso de desarrollo:
+El principal objetivo de esta implementación fue automatizar el flujo de trabajo del equipo utilizando **GitHub Actions**, asegurando que:
 
-- **Instalación de dependencias** de manera automática.
-- **Ejecución de pruebas** cada vez que haya cambios en el código.
-- **Generación de la aplicación** de forma continua para asegurar que la integración de nuevas funcionalidades no afecte al comportamiento del sistema.
+- **Se instalen las dependencias necesarias** de manera automática.
+- **Se ejecuten pruebas automatizadas** para verificar el correcto funcionamiento del código antes de la integración.
+- **Se construya el proyecto de forma continua** para garantizar que la aplicación se mantenga en un estado listo para producción.
 
 ## 3. Proceso de Implementación
 
 ### 3.1. Revisión Inicial del Proyecto
 
-Antes de comenzar la configuración del flujo de trabajo, se revisó la estructura actual del proyecto. Se identificó que el repositorio ya estaba configurado, y que el proyecto estaba desarrollado con **Next.js**. Además, se verificaron las versiones de **Node.js** y los frameworks utilizados, así como las herramientas necesarias para las pruebas automatizadas.
+Antes de comenzar la configuración de **GitHub Actions**, se realizó una revisión detallada del proyecto. Se identificó que, además de ser un proyecto de **Next.js**, el repositorio ya estaba configurado para ser utilizado con **Maven**, lo que implicaba que también se ejecutaban procesos específicos para la gestión de dependencias y construcción del proyecto mediante Maven.
 
-### 3.2. Creación del Archivo de Workflow
+Inicialmente, se intentó integrar **GitHub Actions** en este repositorio Maven, pero durante la ejecución del flujo de trabajo comenzaron a surgir errores relacionados con la compatibilidad entre Maven y la configuración de las dependencias.
 
-Se creó un archivo de workflow de GitHub Actions ubicado en `.github/workflows/ci.yml`. En este archivo se definieron los siguientes pasos:
+### 3.2. Problemas Iniciales con Maven
 
-1. **Configuración del Entorno:**
-   - Se utilizó la acción **`actions/setup-node`** para instalar y configurar la versión correcta de **Node.js** (se optó por la versión 16).
+Cuando se integraron **GitHub Actions** en el repositorio Maven, se experimentaron varios problemas relacionados con la ejecución de los comandos y la gestión de dependencias. En particular, los errores se presentaron durante el proceso de **ejecución de Maven** para la construcción del proyecto, lo que resultó en fallos en el flujo de trabajo. Los problemas incluyeron:
+
+- **Dependencias incompatibles o mal configuradas** en el archivo `pom.xml`, lo que impedía la correcta ejecución del build.
+- **Errores de configuración del plugin Maven** que causaban fallos en las etapas de instalación de recursos y pruebas.
+- **Confusión entre las configuraciones de Next.js y Maven**, ya que el proyecto era híbrido, con dependencias tanto para el backend como para el frontend.
+
+### 3.3. Solución de Problemas y Ajustes
+
+Tras identificar los errores, se optó por reconfigurar el flujo de trabajo para adaptarlo específicamente a un proyecto **Next.js** sin la necesidad de integrar Maven en ese contexto, ya que Maven no era necesario para la gestión de dependencias de **Next.js**. Los pasos realizados para solucionar los problemas fueron:
+
+1. **Reconfiguración del flujo de trabajo**: Se creó un nuevo archivo de **GitHub Actions** separado que solo manejara las tareas de **Node.js** y **Next.js**. Esto evitó conflictos con las configuraciones previas de Maven.
    
-2. **Instalación de Dependencias:**
-   - Se configuró la instalación de dependencias a través de **`npm install`** para asegurar que todas las librerías necesarias estuvieran disponibles para el proyecto.
+2. **Eliminación de pasos innecesarios relacionados con Maven**: Dado que el proyecto no utilizaba Maven para la gestión de dependencias del frontend, se eliminaron esos pasos para centrarse únicamente en las herramientas adecuadas para **Next.js**.
 
-3. **Ejecución de Pruebas:**
-   - Se configuraron comandos para ejecutar las pruebas utilizando **`npm test`**, asegurando que todas las pruebas unitarias y de integración se ejecutaran automáticamente antes de hacer un commit o despliegue.
+3. **Adaptación a las necesidades del proyecto**: Se reconfiguró la instalación de dependencias, ejecución de pruebas y construcción específicamente para un entorno de **Node.js**. Esto incluyó la instalación de dependencias con **npm**, la ejecución de pruebas con **Jest** y la creación del build con el comando **`npm run build`**.
 
-4. **Construcción de la Aplicación:**
-   - Se añadió un paso para generar la versión optimizada de la aplicación utilizando **`npm run build`**, que se utilizará en el despliegue posterior.
+### 3.4. Creación del Nuevo Workflow
 
-### 3.3. Configuración de los Triggers
+Una vez solucionados los problemas, se creó un archivo de flujo de trabajo actualizado para **GitHub Actions**. Este workflow incluye los siguientes pasos:
 
-El archivo de workflow fue configurado para que las acciones se ejecutaran en los siguientes eventos:
+- **Configuración del entorno de Node.js** con la acción **`actions/setup-node`**, asegurando que se utilizara la versión correcta de Node.js (16).
+- **Instalación de dependencias** a través de **npm install**, para instalar todas las librerías necesarias para el proyecto de **Next.js**.
+- **Ejecución de pruebas** utilizando **`npm test`**, para asegurar que las pruebas unitarias se ejecutaran correctamente antes de la integración.
+- **Construcción del proyecto** con **`npm run build`**, para generar la versión optimizada de la aplicación.
 
-- **Push**: Cada vez que haya un push en las ramas `main` y `develop`.
-- **Pull Request**: Para validar los cambios antes de fusionar cualquier PR en estas ramas.
+### 3.5. Verificación de los Resultados
 
-### 3.4. Verificación de los Resultados
+Tras la reconfiguración, se ejecutó el workflow varias veces para verificar que todos los pasos funcionaran correctamente. Esta vez, el flujo de trabajo se ejecutó sin errores, y las tareas de integración continua y automatización del build fueron exitosas. Se validó que el código pasara correctamente por las pruebas automatizadas y que el proyecto se construyera según lo esperado.
 
-Una vez configurado el workflow, se procedió a realizar varias pruebas para verificar que los pasos definidos funcionaran correctamente. Se observó que el flujo de trabajo inicial tenía algunos errores relacionados con las dependencias del proyecto y su correcta instalación.
+### 3.6. Ajustes Posteriores
 
-### 3.5. Ajustes Posteriores
+Aunque el flujo de trabajo principal ya funcionaba correctamente, se continuaron realizando ajustes menores para optimizar los pasos y reducir el tiempo de ejecución. Estos ajustes incluyeron:
 
-Después de realizar algunas pruebas iniciales y ver algunos errores durante la ejecución de las pruebas, se realizaron los siguientes ajustes:
-
-- **Actualización de dependencias**: Algunas dependencias que faltaban fueron instaladas específicamente dentro del workflow.
-- **Corrección de comandos**: Se corrigieron comandos de instalación y ejecución de pruebas para que se adaptaran mejor a la estructura del proyecto.
+- **Optimización del caché de dependencias** para reducir los tiempos de instalación de las librerías.
+- **Mejoras en la ejecución de las pruebas** para que se ejecutaran más rápido, eliminando tests redundantes.
 
 ## 4. Resultados y Beneficios
 
-La implementación de **GitHub Actions** ha permitido que el proceso de desarrollo sea más eficiente y menos propenso a errores. Los beneficios inmediatos incluyen:
+La implementación exitosa de **GitHub Actions** ha permitido automatizar varios procesos críticos del ciclo de vida del desarrollo, lo que resultó en varios beneficios:
 
-- **Automatización del proceso de integración continua**: Cada vez que hay un push o pull request, el código pasa automáticamente por una serie de pruebas antes de ser integrado al proyecto principal.
-- **Reducción de errores humanos**: La automatización elimina la necesidad de realizar las pruebas y construcciones manualmente, lo que disminuye el riesgo de errores.
-- **Mejora de la colaboración entre desarrolladores**: Todos los desarrolladores pueden confiar en que el código que se integra al repositorio pasa una serie de pruebas y está listo para la producción.
+- **Automatización de la integración continua**: Cada vez que se realiza un push o pull request, el código se valida automáticamente, se instalan las dependencias, se ejecutan las pruebas y se construye el proyecto.
+- **Reducción de errores manuales**: La automatización minimiza el riesgo de errores causados por la intervención manual, especialmente en los procesos de instalación de dependencias y ejecución de pruebas.
+- **Mejora en la calidad del código**: El proceso de pruebas automatizado asegura que los errores sean detectados de forma temprana, lo que mejora la calidad general del proyecto.
+- **Facilita la colaboración**: Los desarrolladores pueden colaborar de manera más eficiente al tener un flujo de trabajo estandarizado y automatizado para validar los cambios antes de la integración.
 
 ## 5. Plan de Mejoras
 
-Aunque la configuración inicial de **GitHub Actions** fue exitosa, se identificaron algunas áreas de mejora:
+Aunque la integración inicial de **GitHub Actions** fue exitosa, se identificaron áreas en las que se puede mejorar:
 
-- **Optimización del flujo de trabajo**: Se planea dividir los pasos de instalación de dependencias en pasos más específicos para mejorar la eficiencia y evitar posibles conflictos de versiones.
-- **Ampliación de las pruebas automatizadas**: Se espera agregar pruebas de integración y pruebas de rendimiento para cubrir más aspectos del sistema.
-- **Despliegue automático**: En fases posteriores del proyecto, se añadirá un flujo de trabajo de **despliegue continuo (CD)** para que la aplicación se despliegue automáticamente al entorno de producción una vez pase las pruebas.
+- **Optimización del caché de dependencias**: Para reducir aún más el tiempo de ejecución de la instalación de dependencias, se planifica implementar un caché más efectivo.
+- **Extensión de pruebas**: Se tiene previsto ampliar la cobertura de las pruebas automatizadas para incluir pruebas de integración y pruebas de rendimiento.
+- **Despliegue continuo**: En el futuro, se integrará un flujo de trabajo de **despliegue automático (CD)**, de modo que el proyecto se pueda desplegar en producción automáticamente después de pasar todas las pruebas.
 
 ## 6. Conclusión
 
-La implementación de **GitHub Actions** en el proyecto de **Next.js** ha sido exitosa. El proceso de automatización de las pruebas y la construcción del proyecto se configuró correctamente, y la integración continua ahora ayuda a garantizar la calidad del código. Sin embargo, se seguirán realizando ajustes y mejoras en los próximos ciclos de desarrollo para optimizar el proceso de CI/CD. Esta integración es un paso importante hacia la automatización total del flujo de trabajo del equipo y ayudará a mantener la calidad del proyecto a medida que evoluciona.
-
----
-
-Este informe proporciona una visión detallada de cómo se implementó y configuró **GitHub Actions** en el proyecto, los desafíos que se encontraron y los pasos que se seguirán para mejorar la automatización en el futuro.
+La implementación de **GitHub Actions** ha sido exitosa y ha mejorado significativamente el flujo de trabajo del equipo. Aunque se encontraron algunos problemas iniciales al integrar GitHub Actions en un repositorio Maven, se resolvieron eficazmente y se configuró un flujo de trabajo eficiente para un proyecto **Next.js**. Esto ha permitido automatizar el proceso de integración continua, asegurando la calidad del código y mejorando la eficiencia general del equipo. Sin embargo, se seguirán realizando ajustes y mejoras en los próximos ciclos de desarrollo para optimizar el proceso de CI/CD.
