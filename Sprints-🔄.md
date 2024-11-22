@@ -137,3 +137,9 @@ Durante este sprint nos dimos de cuenta de varios fallos que se habían cometido
 ![image](https://github.com/user-attachments/assets/54d562a0-e0f2-44d7-beaa-a898077e4226)
 
 ![image-1](https://github.com/user-attachments/assets/741ad626-66d5-476a-bf07-eae7567e4b1b)
+
+# Informes generales
+
+## Diagrama de flujo acumulado
+![imagen](https://github.com/user-attachments/assets/9bb5e3dc-7d23-486b-9e7a-44a9f3030998)
+
