@@ -17,7 +17,7 @@ Para configurar **GitHub Actions** en estos repositorios con **Maven**, se tuvo 
 Cuando se integraron **GitHub Actions** en el repositorio de Usuarios, se experimentaron varios problemas relacionados con la ejecución de los comandos y la gestión de dependencias. En particular, los errores se presentaron durante el proceso de **ejecución de Maven** para la construcción del proyecto, lo que resultó en fallos en el flujo de trabajo. Los problemas incluyeron:
 
 - **Dependencias incompatibles o mal configuradas** en el archivo `pom.xml`, lo que impedía la correcta ejecución del build.
-- **Errores de configuración del plugin **Maven** que causaban fallos en las etapas de instalación de recursos y pruebas.
+- **Errores de configuración del plugin Maven** que causaban fallos en las etapas de instalación de recursos y pruebas.
 
 ### 2.3. Solución de Problemas y Ajustes
 
