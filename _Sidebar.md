@@ -41,3 +41,9 @@
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84#3%EF%B8%8F%E2%83%A3-tercer-sprint">3️⃣ Tercer Sprint</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Sprints-%F0%9F%94%84#4%EF%B8%8F%E2%83%A3-cuarto-sprint">4️⃣ Cuarto Sprint</a></h3>
 </details>
+
+<details> <summary><h2><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/GitHub-Actions-%F0%9F%8E%AF">GitHub Actions 🎯</a></h2></summary>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/GitHub-Actions-%F0%9F%8E%AF#-introducci%C3%B3n">💡 Introducción</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/GitHub-Actions-%F0%9F%8E%AF#%EF%B8%8F-proceso-de-implementaci%C3%B3n">⚙️ Proceso de Implementación</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/GitHub-Actions-%F0%9F%8E%AF#-implementaci%C3%B3n-en-el-repositorio-de-la-gui">👥 Implementación en el repositorio de la GUI</a></h3>
+</details>
