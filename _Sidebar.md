@@ -11,6 +11,8 @@
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-2">Informe Semana 2</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-3">Informe Semana 3</a></h3>
 <h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-4">Informe Semana 4</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-5">Informe Semana 5</a></h3>
+<h3><a href="https://github.com/UExGPSASEE/proyecto24-gc03/wiki/Informes-%F0%9F%93%91#informe-semana-6">Informe Semana 6</a></h3>
 </details>
 
 <details> 
